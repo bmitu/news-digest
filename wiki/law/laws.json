@@ -3632,6 +3632,41 @@
   "reports": [
    {
     "args": {
+     "by": "Governor Kathy Hochul",
+     "law": "legislation prohibiting companies from offering certain unsafe chatbot features to minors",
+     "status": "signed",
+     "where": "New York",
+     "date": "In October"
+    },
+    "quote": "In October the Governor signed legislation prohibiting companies from offering certain unsafe chatbot features to minors",
+    "source": "governor.ny.gov",
+    "title": "New York Ban AI Chatbot Toys for 5 Years",
+    "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+    "published": "2026-11-24T21:49:50+00:00",
+    "item": "688cef16b739",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": "2026-10",
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": "2026-10",
+  "id": "L027e0813",
+  "stage": "passed",
+  "stage_status": "signed",
+  "name": "legislation prohibiting companies from offering certain unsafe chatbot features to minors",
+  "by": [
+   "Governor Kathy Hochul"
+  ],
+  "reported": "2026-11-24"
+ },
+ {
+  "group": "US states and cities",
+  "place": "New York",
+  "reports": [
+   {
+    "args": {
      "by": "Kathy Hochul",
      "law": "a separate chatbot safety law for minors",
      "status": "signed",
@@ -5203,6 +5238,24 @@
     "place": "New York",
     "date": null,
     "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "Governor Kathy Hochul",
+     "law": "The RAISE Act",
+     "status": "passed",
+     "where": "New York"
+    },
+    "quote": "Governor Hochul also passed The RAISE Act, a nation-leading standard for AI transparency and safety for powerful frontier AI models.",
+    "source": "governor.ny.gov",
+    "title": "New York Ban AI Chatbot Toys for 5 Years",
+    "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+    "published": "2026-11-24T21:49:50+00:00",
+    "item": "688cef16b739",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "passed"
    }
   ],
   "ids": [
@@ -5212,13 +5265,14 @@
   "date": null,
   "id": "L853da473",
   "stage": "passed",
-  "stage_status": "signed into law",
+  "stage_status": "passed",
   "name": "Responsible AI Safety and Education (RAISE) Act, requiring AI firms to publish information about their safety protocols",
   "by": [
+   "Governor Kathy Hochul",
    "Kathy Hochul",
    "New York"
   ],
-  "reported": "2026-11-13"
+  "reported": "2026-11-24"
  },
  {
   "group": "US states and cities",
@@ -9917,6 +9971,41 @@
   "reported": "2026-11-23"
  },
  {
+  "group": "US states and cities",
+  "place": "New York",
+  "reports": [
+   {
+    "args": {
+     "by": "Governor Kathy Hochul",
+     "law": "S.9408A/A.11144B, a bill establishing a five-year pause on AI chatbot toys",
+     "status": "signed",
+     "where": "New York",
+     "date": "today"
+    },
+    "quote": "Governor Kathy Hochul today signed a bill establishing a five-year pause on AI chatbot toys.",
+    "source": "governor.ny.gov",
+    "title": "New York Ban AI Chatbot Toys for 5 Years",
+    "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+    "published": "2026-11-24T21:49:50+00:00",
+    "item": "688cef16b739",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": "2026-11-24",
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": "2026-11-24",
+  "id": "Le1f0204d",
+  "stage": "passed",
+  "stage_status": "signed",
+  "name": "S.9408A/A.11144B, a bill establishing a five-year pause on AI chatbot toys",
+  "by": [
+   "Governor Kathy Hochul"
+  ],
+  "reported": "2026-11-24"
+ },
+ {
   "group": "European Union",
   "place": "",
   "reports": [
@@ -10049,6 +10138,127 @@
   "name": "proposed AI notice and compliance certification",
   "by": [
    "Pennsylvania’s court advisory committee"
+  ],
+  "reported": "2026-11-24"
+ },
+ {
+  "group": "US states and cities",
+  "place": "New York",
+  "reports": [
+   {
+    "args": {
+     "by": "Governor Kathy Hochul",
+     "law": "five-year moratorium on toys with embedded or integrated AI chatbots",
+     "status": "takes effect 90 days after signing",
+     "where": "New York"
+    },
+    "quote": "Since the new law takes effect 90 days after signing, Governor Hochul also urged parents and caregivers",
+    "source": "governor.ny.gov",
+    "title": "New York Ban AI Chatbot Toys for 5 Years",
+    "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+    "published": "2026-11-24T21:49:50+00:00",
+    "item": "688cef16b739",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "Senate",
+     "law": "moratorium on AI-powered chatbot toys",
+     "status": "nearly unanimous support",
+     "where": "New York"
+    },
+    "quote": "I applaud Governor Hochul and the nearly unanimous support of the Senate and Assembly in taking swift action to protect New York’s children.",
+    "source": "governor.ny.gov",
+    "title": "New York Ban AI Chatbot Toys for 5 Years",
+    "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+    "published": "2026-11-24T21:49:50+00:00",
+    "item": "688cef16b739",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lc20e0766",
+  "stage": "passed",
+  "stage_status": "takes effect 90 days after signing",
+  "name": "five-year moratorium on toys with embedded or integrated AI chatbots",
+  "by": [
+   "Governor Kathy Hochul",
+   "Senate"
+  ],
+  "reported": "2026-11-24"
+ },
+ {
+  "group": "US states and cities",
+  "place": "New York",
+  "reports": [
+   {
+    "args": {
+     "by": "Senator Andrew Gounardes",
+     "law": "moratorium on AI-powered chatbot companion toys for children",
+     "status": "championed",
+     "where": "New York"
+    },
+    "quote": "I am proud to have worked with Senator Gounardes to champion this moratorium on the manufacture, exchange, distribution, and sale of AI-powered chatbot companion toys for children in New York",
+    "source": "governor.ny.gov",
+    "title": "New York Ban AI Chatbot Toys for 5 Years",
+    "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+    "published": "2026-11-24T21:49:50+00:00",
+    "item": "688cef16b739",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L16eee6dd",
+  "stage": "as reported",
+  "stage_status": "championed",
+  "name": "moratorium on AI-powered chatbot companion toys for children",
+  "by": [
+   "Senator Andrew Gounardes"
+  ],
+  "reported": "2026-11-24"
+ },
+ {
+  "group": "US states and cities",
+  "place": "New York",
+  "reports": [
+   {
+    "args": {
+     "by": "Governor Kathy Hochul",
+     "law": "ban on AI-generated child sexual abuse material",
+     "status": "outlawed",
+     "where": "New York"
+    },
+    "quote": "The Governor also outlawed AI-generated child sexual abuse material.",
+    "source": "governor.ny.gov",
+    "title": "New York Ban AI Chatbot Toys for 5 Years",
+    "link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+    "published": "2026-11-24T21:49:50+00:00",
+    "item": "688cef16b739",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L2d47d3f9",
+  "stage": "as reported",
+  "stage_status": "outlawed",
+  "name": "ban on AI-generated child sexual abuse material",
+  "by": [
+   "Governor Kathy Hochul"
   ],
   "reported": "2026-11-24"
  },
@@ -10701,6 +10911,41 @@
    "California"
   ],
   "reported": "2026-11-25"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "California",
+     "law": "ban on AI doctors",
+     "status": "set to take effect",
+     "date": "2027-01-01"
+    },
+    "quote": "Come Jan. 1, 2027, California is set to eliminate one potential way to address this shortage.",
+    "source": "STAT health tech",
+    "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+    "link": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+    "published": "2026-11-30T09:30:00+00:00",
+    "item": "a9d0c800c2ed",
+    "eid": "E7e7da1ee",
+    "group": "US states and cities",
+    "place": "California",
+    "date": "2027-01-01",
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": "2027-01-01",
+  "id": "L5eb237fc",
+  "stage": "as reported",
+  "stage_status": "set to take effect",
+  "name": "ban on AI doctors",
+  "by": [
+   "California"
+  ],
+  "reported": "2026-11-30"
  },
  {
   "group": "US states and cities",
