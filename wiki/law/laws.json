@@ -371,6 +371,24 @@
     "place": "California",
     "date": null,
     "stage": "stopped"
+   },
+   {
+    "args": {
+     "by": "California",
+     "law": "SB 1047 safety bill",
+     "status": "killed",
+     "where": "California"
+    },
+    "quote": "California’s SB 1047 safety bill, which ended up being killed in favor of the much lighter-touch SB 53",
+    "source": "TechCrunch",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "published": "2026-11-30T15:59:45+00:00",
+    "item": "f835f19ea21a",
+    "group": "US states and cities",
+    "place": "California",
+    "date": null,
+    "stage": "stopped"
    }
   ],
   "ids": [
@@ -379,13 +397,13 @@
   "date": "2024",
   "id": "L962b2076",
   "stage": "stopped",
-  "stage_status": "vetoed",
+  "stage_status": "killed",
   "name": "SB 1047",
   "by": [
    "California",
    "Gavin Newsom"
   ],
-  "reported": "2026-11-13"
+  "reported": "2026-11-30"
  },
  {
   "group": "US states and cities",
@@ -824,6 +842,24 @@
     "place": "",
     "date": null,
     "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "US Commerce Department",
+     "law": "new remote access rules",
+     "status": "recently laid out",
+     "where": "US"
+    },
+    "quote": "the new remote access rules recently laid out by the Commerce Department",
+    "source": "The Verge",
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "published": "2026-11-30T10:03:11-05:00",
+    "item": "5061806588bf",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
    }
   ],
   "ids": [
@@ -836,9 +872,10 @@
   "name": "Remote Access Security Act",
   "by": [
    "House",
-   "Remote Access Security Act"
+   "Remote Access Security Act",
+   "US Commerce Department"
   ],
-  "reported": "2026-11-16"
+  "reported": "2026-11-30"
  },
  {
   "group": "US states and cities",
@@ -2328,6 +2365,60 @@
   "reported": "2026-10-27"
  },
  {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Federal Communications Commission",
+     "law": "ban foreign-made humanoid robots, four-legged robots and robot vacuums",
+     "status": "ban",
+     "where": "US",
+     "date": "July"
+    },
+    "quote": "In July, the Federal Communications Commission used national security justifications to ban foreign-made humanoid robots, four-legged robots and robot vacuums.",
+    "source": "Ars Technica",
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "published": "2026-11-30T22:07:30+00:00",
+    "item": "ad98d0887e32",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2026-07",
+    "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "FCC",
+     "law": "foreign robot ban",
+     "status": "in place; Intel received a waiver"
+    },
+    "quote": "whether its robotic vehicles even qualify as robots covered by the FCC ban",
+    "source": "Techdirt",
+    "title": "The Trump Admin Isn’t Bright Enough To ‘Ban’ Foreign Robots And Drones, And The Press Should Stop Pretending Otherwise",
+    "link": "https://www.techdirt.com/2026/10/30/the-trump-admin-isnt-bright-enough-to-ban-foreign-robots-and-drones-and-the-press-should-stop-pretending-otherwise/",
+    "published": "2026-10-30T12:22:55+00:00",
+    "item": "18cbc253d130",
+    "eid": "E2fba6050",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": "2026-07",
+  "id": "L85ca671d",
+  "stage": "in force",
+  "stage_status": "in place; Intel received a waiver",
+  "name": "ban foreign-made humanoid robots, four-legged robots and robot vacuums",
+  "by": [
+   "FCC",
+   "Federal Communications Commission"
+  ],
+  "reported": "2026-11-30"
+ },
+ {
   "group": "US states and cities",
   "place": "Indiana",
   "reports": [
@@ -2783,6 +2874,41 @@
    "California"
   ],
   "reported": "2026-10-28"
+ },
+ {
+  "group": "US states and cities",
+  "place": "New York (New York City)",
+  "reports": [
+   {
+    "args": {
+     "by": "New York City public schools",
+     "law": "student use of AI tools",
+     "status": "paused",
+     "date": "2026-09"
+    },
+    "quote": "the New York City public schools and the Los Angeles Unified system—hit the brakes on student use of AI tools",
+    "source": "Education Week",
+    "title": "Teachers Debate AI in Classrooms: Timesaver or Shortcut Around Learning?",
+    "link": "https://www.edweek.org/technology/teachers-debate-ai-in-classrooms-timesaver-or-shortcut-around-learning/2026/11",
+    "published": "2026-11-30T22:12:21+00:00",
+    "item": "b54a6adc9ec1",
+    "eid": "E3b5850a6",
+    "group": "US states and cities",
+    "place": "New York (New York City)",
+    "date": "2026-09",
+    "stage": "stopped"
+   }
+  ],
+  "ids": [],
+  "date": "2026-09",
+  "id": "L8997b95c",
+  "stage": "stopped",
+  "stage_status": "paused",
+  "name": "student use of AI tools",
+  "by": [
+   "New York City public schools"
+  ],
+  "reported": "2026-11-30"
  },
  {
   "group": "US states and cities",
@@ -4952,6 +5078,43 @@
    },
    {
     "args": {
+     "by": "BIS",
+     "law": "BIS rule bars TSMC and Samsung from making ≤16nm chips for Chinese designers without a US license",
+     "status": "bars",
+     "where": "US",
+     "date": "Nov 19"
+    },
+    "quote": "A Nov 19 BIS rule bars TSMC and Samsung from making ≤16nm chips for Chinese designers without a US license",
+    "source": "Latent Space",
+    "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+    "link": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+    "published": "2026-11-30T22:02:40+00:00",
+    "item": "91211e9b2834",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2026-11-19",
+    "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "US",
+     "law": "new rules that may block TSMC and Samsung from manufacturing Chinese AI chips",
+     "status": "new rules, may block",
+     "where": "US"
+    },
+    "quote": "New US rules may block TSMC and Samsung from manufacturing Chinese AI chips",
+    "source": "Latent Space",
+    "title": "[AINews] Riemann Hypothesis proved...twice independently",
+    "link": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
+    "published": "2026-11-21T05:02:13+00:00",
+    "item": "45149ab56aed",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "stopped"
+   },
+   {
+    "args": {
      "by": "U.S.",
      "law": "Access to Chips and Tokens",
      "status": "Tightens",
@@ -4985,15 +5148,34 @@
     "place": "",
     "date": null,
     "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "Trump administration",
+     "law": "crack down on China’s access to advanced AI chip technology housed in foreign data centers",
+     "status": "moved to crack down",
+     "where": "US"
+    },
+    "quote": "the Trump administration moved to crack down on China’s access to advanced AI chip technology housed in foreign data centers",
+    "source": "Ars Technica",
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "published": "2026-11-30T22:07:30+00:00",
+    "item": "ad98d0887e32",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
    }
   ],
   "ids": [],
-  "date": "2026-11-18",
+  "date": "2026-11-19",
   "id": "L0611d30a",
-  "stage": "in force",
-  "stage_status": "imposed",
+  "stage": "stopped",
+  "stage_status": "new rules, may block",
   "name": "rule change closing a loophole that let foreign rivals bypass export curbs on advanced computer chips by renting remote access from data centers in Indonesia, Malaysia, Singapore, Thailand, and Brazil",
   "by": [
+   "BIS",
    "Commerce Department",
    "Department of Commerce",
    "Scott Bessent",
@@ -5006,7 +5188,7 @@
    "United States",
    "Washington"
   ],
-  "reported": "2026-11-27"
+  "reported": "2026-11-30"
  },
  {
   "group": "United States (federal)",
@@ -5029,37 +5211,18 @@
     "place": "",
     "date": null,
     "stage": "in force"
-   },
-   {
-    "args": {
-     "by": "FCC",
-     "law": "foreign robot ban",
-     "status": "in place; Intel received a waiver"
-    },
-    "quote": "whether its robotic vehicles even qualify as robots covered by the FCC ban",
-    "source": "Techdirt",
-    "title": "The Trump Admin Isn’t Bright Enough To ‘Ban’ Foreign Robots And Drones, And The Press Should Stop Pretending Otherwise",
-    "link": "https://www.techdirt.com/2026/10/30/the-trump-admin-isnt-bright-enough-to-ban-foreign-robots-and-drones-and-the-press-should-stop-pretending-otherwise/",
-    "published": "2026-10-30T12:22:55+00:00",
-    "item": "18cbc253d130",
-    "eid": "E2fba6050",
-    "group": "United States (federal)",
-    "place": "",
-    "date": null,
-    "stage": "in force"
    }
   ],
   "ids": [],
   "date": null,
   "id": "L48c81982",
   "stage": "in force",
-  "stage_status": "in place; Intel received a waiver",
+  "stage_status": "in effect; Intel petitioned for a waiver",
   "name": "ban on foreign-made automated guided vehicles (AI-powered robots)",
   "by": [
-   "FCC",
    "US Federal Communications Commission"
   ],
-  "reported": "2026-10-30"
+  "reported": "2026-10-19"
  },
  {
   "group": "US states and cities",
@@ -6226,6 +6389,41 @@
    "James Comer"
   ],
   "reported": "2026-10-27"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "President Donald Trump",
+     "law": "presidential proclamation that declared imports of foreign-made factory robots a national security threat",
+     "status": "issued",
+     "where": "US",
+     "date": "October 28"
+    },
+    "quote": "On October 28, President Donald Trump also issued a presidential proclamation that declared imports of foreign-made factory robots a national security threat.",
+    "source": "Ars Technica",
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "published": "2026-11-30T22:07:30+00:00",
+    "item": "ad98d0887e32",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2026-10-28",
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": "2026-10-28",
+  "id": "L6ff24168",
+  "stage": "passed",
+  "stage_status": "issued",
+  "name": "presidential proclamation that declared imports of foreign-made factory robots a national security threat",
+  "by": [
+   "President Donald Trump"
+  ],
+  "reported": "2026-11-30"
  },
  {
   "group": "US states and cities",
@@ -9740,40 +9938,6 @@
   "reports": [
    {
     "args": {
-     "by": "US",
-     "law": "new rules that may block TSMC and Samsung from manufacturing Chinese AI chips",
-     "status": "new rules, may block",
-     "where": "US"
-    },
-    "quote": "New US rules may block TSMC and Samsung from manufacturing Chinese AI chips",
-    "source": "Latent Space",
-    "title": "[AINews] Riemann Hypothesis proved...twice independently",
-    "link": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
-    "published": "2026-11-21T05:02:13+00:00",
-    "item": "45149ab56aed",
-    "group": "United States (federal)",
-    "place": "",
-    "date": null,
-    "stage": "stopped"
-   }
-  ],
-  "ids": [],
-  "date": null,
-  "id": "L9ee561c0",
-  "stage": "stopped",
-  "stage_status": "new rules, may block",
-  "name": "new rules that may block TSMC and Samsung from manufacturing Chinese AI chips",
-  "by": [
-   "US"
-  ],
-  "reported": "2026-11-21"
- },
- {
-  "group": "United States (federal)",
-  "place": "",
-  "reports": [
-   {
-    "args": {
      "by": "US bankruptcy court",
      "law": "appointment of a Consumer Privacy Ombudsman to review any sale involving user data",
      "status": "ordered"
@@ -10841,6 +11005,197 @@
    "Poland"
   ],
   "reported": "2026-11-27"
+ },
+ {
+  "group": "Other countries",
+  "place": "South Korea",
+  "reports": [
+   {
+    "args": {
+     "by": "South Korea's Broadcasting Media Communications Review Committee",
+     "law": "designation of 27 AI chat service features as harmful media for youth",
+     "status": "designated",
+     "date": "2026-11-30"
+    },
+    "quote": "designated 27 AI chat service features as harmful media for youth due to their generation of sexually explicit content.",
+    "source": "OECD AI Incidents Monitor",
+    "title": "AI Chat Services Classified as Harmful to Youth for Generating Explicit Content in South Korea - OECD.AI",
+    "link": "https://oecd.ai/en/incidents/2026-11-30-97b3",
+    "published": "2026-11-30T00:00:00+00:00",
+    "item": "ac6b5303590a",
+    "eid": "E0cebae3c",
+    "group": "Other countries",
+    "place": "South Korea",
+    "date": "2026-11-30",
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": "2026-11-30",
+  "id": "L36e02dd7",
+  "stage": "passed",
+  "stage_status": "designated",
+  "name": "designation of 27 AI chat service features as harmful media for youth",
+  "by": [
+   "South Korea's Broadcasting Media Communications Review Committee"
+  ],
+  "reported": "2026-11-30"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "US Commerce Department",
+     "law": "trade blacklist",
+     "status": "adds Megaspeed",
+     "where": "US"
+    },
+    "quote": "US Commerce Department adds Megaspeed to trade blacklist",
+    "source": "The Verge",
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "published": "2026-11-30T10:03:11-05:00",
+    "item": "5061806588bf",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lab93ee83",
+  "stage": "as reported",
+  "stage_status": "adds Megaspeed",
+  "name": "trade blacklist",
+  "by": [
+   "US Commerce Department"
+  ],
+  "reported": "2026-11-30"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "U.S. Bureau of Industry and Security",
+     "law": "export controls",
+     "status": "enforces",
+     "where": "U.S."
+    },
+    "quote": "U.S. Bureau of Industry and Security, which enforces export controls",
+    "source": "TechCrunch",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "published": "2026-11-30T16:15:45+00:00",
+    "item": "bed6adc593b1",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L520d114a",
+  "stage": "as reported",
+  "stage_status": "enforces",
+  "name": "export controls",
+  "by": [
+   "U.S. Bureau of Industry and Security"
+  ],
+  "reported": "2026-11-30"
+ },
+ {
+  "group": "China",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "China",
+     "law": "new restrictions on exports of robots and related robotics hardware and software technologies",
+     "status": "announced",
+     "where": "China"
+    },
+    "quote": "China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by year’s end.",
+    "source": "Ars Technica",
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "published": "2026-11-30T22:07:30+00:00",
+    "item": "ad98d0887e32",
+    "group": "China",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "China’s Ministry of Commerce",
+     "law": "new restrictions on exports of robots and related robotics hardware and software technologies",
+     "status": "will go into effect",
+     "where": "China",
+     "date": "December 29, 2026"
+    },
+    "quote": "The ministry said that the new restrictions will go into effect on December 29, 2026.",
+    "source": "Ars Technica",
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "published": "2026-11-30T22:07:30+00:00",
+    "item": "ad98d0887e32",
+    "group": "China",
+    "place": "",
+    "date": "2026-12-29",
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": "2026-12-29",
+  "id": "Lcc4c3258",
+  "stage": "passed",
+  "stage_status": "announced",
+  "name": "new restrictions on exports of robots and related robotics hardware and software technologies",
+  "by": [
+   "China",
+   "China’s Ministry of Commerce"
+  ],
+  "reported": "2026-11-30"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Federal Communications Commission",
+     "law": "FCC waiver to ensure that it could continue importing foreign-made robotic vehicles made in Japan or South Korea",
+     "status": "received",
+     "where": "US"
+    },
+    "quote": "Intel sought and received an FCC waiver to ensure that it could continue importing foreign-made robotic vehicles made in Japan or South Korea",
+    "source": "Ars Technica",
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "published": "2026-11-30T22:07:30+00:00",
+    "item": "ad98d0887e32",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lb4b75aab",
+  "stage": "as reported",
+  "stage_status": "received",
+  "name": "FCC waiver to ensure that it could continue importing foreign-made robotic vehicles made in Japan or South Korea",
+  "by": [
+   "Federal Communications Commission"
+  ],
+  "reported": "2026-11-30"
  },
  {
   "group": "US states and cities",
