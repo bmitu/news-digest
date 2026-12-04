@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Former Anthropic employee criticism</title>
+<style>
+details.record>summary{cursor:pointer}details.record>summary h2{display:inline}
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#6b6a65;--card:#fff;--line:#e6e3dc;--accent:#2f5d8a;
+--ok:#2e7d4f;--mid:#9a6b00;--bad:#b3261e;--chip:#f1eee7}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#ecebe6;--muted:#a3a19a;
+--card:#1f1f1d;--line:#34332f;--accent:#8db8e3;--ok:#6fcf97;--mid:#e0b44c;--bad:#f28b82;--chip:#2a2926}}
+:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a3a19a;--card:#1f1f1d;--line:#34332f;--accent:#8db8e3;
+--ok:#6fcf97;--mid:#e0b44c;--bad:#f28b82;--chip:#2a2926}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+.scan{font-size:13.5px;font-weight:600;margin:2px 0 6px}.scan.stale{color:var(--bad)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+.meta{color:var(--muted);font-size:12.5px}.t{font-weight:600}
+.one{margin:4px 0}.badge{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:99px;
+border:1px solid currentColor;margin-left:6px;white-space:nowrap}
+.ok{color:var(--ok)}.mid{color:var(--mid)}.bad{color:var(--bad)}
+details>summary{cursor:pointer;color:var(--muted);font-size:13px}
+ul{margin:6px 0 2px;padding-left:20px}.note{font-size:13px;color:var(--muted);margin-top:4px}
+details.src{border-top:1px solid var(--line);padding:6px 0}
+details.src>summary{font-size:16px;color:var(--fg);font-weight:600;padding:6px 0}
+.count{color:var(--muted);font-weight:400;font-size:13px}
+.story{border-left:3px solid var(--accent)}
+.story ul{list-style:none;padding-left:0}.story li{margin:6px 0}
+.who{font-weight:600;font-size:13px}.role{font-size:11.5px;color:var(--muted);border:1px solid var(--line);
+border-radius:99px;padding:0 6px;margin-left:4px}.role.own{color:var(--ok);border-color:currentColor}
+.plain{list-style:none;padding-left:0}.plain li{margin:4px 0}
+details.takes{margin-top:6px;border-top:1px dashed var(--line);padding-top:6px}
+.takes li{font-size:13.5px}.takes q{font-style:italic}
+.pol{display:inline-block;min-width:18px;text-align:center;font-weight:700;margin-right:4px}
+.card .sum{margin:6px 0 4px;font-size:15px}.card .sum p{margin:0 0 8px;line-height:1.55}.more{font-size:13px;font-weight:600}
+.toc{margin:4px 0 16px;padding-left:24px}.toc li{margin:3px 0}.story[id]{scroll-margin-top:64px}
+.lede .fh{font-size:21px;font-weight:700;margin:30px 0 4px}.lede .fh:first-child{margin-top:8px}
+.lede .fh .count{font-size:14px;font-weight:400;color:var(--muted)}
+.lede .lh{font-size:18px;font-weight:700;line-height:1.3;margin:28px 0 6px;padding-left:10px;border-left:4px solid var(--accent)}
+.lede .lh:first-child{margin-top:12px}.lede .lh.also{color:var(--muted);border-left-color:var(--line)}
+.lede .ls{margin:0 0 4px 14px;font-size:15px;line-height:1.55}.lede .toc{margin:0 0 4px 14px}
+.summary p{margin:0 0 10px;font-size:16px;line-height:1.6}sup a{font-size:11px;padding:0 1px}
+.fn{font-size:13px;color:var(--muted)}.fn li{margin:4px 0}.fn q{font-style:italic;color:var(--fg)}
+.inf{font-size:11px;color:var(--mid);margin-left:2px}.crumb{font-size:13px;margin-bottom:12px}
+details.rq{border-top:1px solid var(--line);padding:8px 0}details.rq>summary{font-size:15px;color:var(--fg);font-weight:600}
+details.rq p{margin:8px 0;line-height:1.55}
+.record h3{font-size:15px;margin:14px 0 2px}.record h3:first-child{margin-top:2px}.record li{margin:6px 0}
+nav{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:1}
+nav input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font-size:14px}
+.jump{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:14px;margin-bottom:8px}
+.jump a{text-decoration:none}.jump .n{color:var(--muted);font-size:12px;margin-left:3px}.jump .bar{width:1px;height:16px;background:var(--line)}
+.jump details{position:relative}.jump summary{cursor:pointer;color:var(--accent);list-style:none}.jump summary::-webkit-details-marker{display:none}
+.jump details>div{position:absolute;top:22px;left:0;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:8px;
+padding:6px 0;min-width:180px;box-shadow:0 4px 14px rgba(0,0,0,.12)}.jump details>div a{display:block;padding:5px 12px}
+h2[id],details[id]{scroll-margin-top:100px}details#arguments>summary .n{color:var(--muted);font-size:14px;margin-left:6px}
+</style></head><body><main>
+<div class="crumb"><a href="../digest.html">← AI news, last 7 days</a></div>
+<h1>Former Anthropic employee criticism</h1>
+<div class="scan" id="scan" data-scan="2026-12-04T16:58:25Z">Last scan Fri Dec 4, 16:58 UTC</div><script>(function(){var e=document.getElementById("scan"),h=(Date.now()-Date.parse(e.dataset.scan))/36e5;if(h>50){var d=Math.floor(h/24);e.className+=" stale";e.textContent+=" — not updated for "+(d>1?d+" days":"over a day")+": the latest daily scan did not publish, so “new” below is older than it looks.";}})();</script>
+<div class="sub">2 sources · <span class="mid">single origin (Shaya Zarkesh)</span></div>
+<div class="summary"><p>Shaya Zarkesh, a former Anthropic employee, has published an open letter to ex-colleagues, written after three months away, that questions the company&#x27;s effect on the world and its stance toward rivals. <span class="inf" title="combines what the cited sources say separately">inference</span><sup><a href="#n1" id="r1">1</a></sup><sup><a href="#n2" id="r2">2</a></sup><sup><a href="#n3" id="r3">3</a></sup></p><p>Zarkesh argues that Anthropic has sped up the AI race considerably, by advancing the frontier itself, by accelerating China via distillation and by pressing OpenAI and Google to concentrate solely on RSI.<sup><a href="#n4" id="r4">4</a></sup> Of greater concern to Zarkesh, however, is the belief that the company&#x27;s &quot;dogmatic and hawkish views&quot; on China and competitors have held back cooperation both nationally and internationally.<sup><a href="#n5" id="r5">5</a></sup></p><p>The letter suggests these problems are linked: because Anthropic justifies advancing the frontier partly by distrusting others to lead, Zarkesh worries it has an institutional incentive to stay pessimistic about rivals&#x27; intentions, particularly those of OpenAI and &quot;Sam&quot;.<sup><a href="#n6" id="r6">6</a></sup><sup><a href="#n7" id="r7">7</a></sup> As an illustration, Zarkesh points to an essay on pacing the frontier by &quot;Dario&quot;, saying it gave OpenAI&#x27;s disclosure of a perplexity-based measure only one sentence of acknowledgment.<sup><a href="#n8" id="r8">8</a></sup><sup><a href="#n9" id="r9">9</a></sup></p><p>Zarkesh urges former colleagues to get to know OpenAI staff, assume good intentions and push internally for more collaboration among labs.<sup><a href="#n10" id="r10">10</a></sup> The letter also voices continued &quot;tremendous respect&quot; for Anthropic&#x27;s people and says the company is now exceptionally well placed to steer AI development in a positive direction. <span class="inf" title="combines what the cited sources say separately">inference</span><sup><a href="#n11" id="r11">11</a></sup><sup><a href="#n12" id="r12">12</a></sup></p><p>Zvi Mowshowitz calls the letter excellent.<sup><a href="#n13" id="r13">13</a></sup></p></div><div class="note">Every sentence was checked word for word against quotes from the articles it cites. Each footnote shows its quote, unless the page already quotes as much of that article as we allow; then it links the article instead. A model wrote and arranged the sentences, and a second read checked each against its quotes (written 2026-12-04).</div><h2>Sources quoted</h2><ol class="fn"><li id="n1"><q>Anthropic ex-employee Shaya Zarkesh sends an open letter to his former colleagues after three months on the outside.</q> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n2"><q>it becomes hard to justify Anthropic’s net impact on the world.</q> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n3"><q>Anthropic has managed to turn many of its most important peers into enemies.</q> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n4"><q>I believe Anthropic has significantly accelerated the AI race by pushing the frontier itself, accelerating China through distillation, and adding competitive pressure on OpenAI and Google to singularly focus on RSI.</q> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n5"><q>More concerningly, I believe its dogmatic and hawkish views toward both its competitors and China have hampered progress on national and international cooperation.</q> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n6"><q>I think these two consequences are related. A large part of Anthropic’s justification for pushing the frontier is that it doesn’t trust other parties to lead the race.</q> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n7"><q>I worry that this creates an institutional incentive to maintain a pessimistic view of its competitors’ intentions – especially those of Sam and OpenAI.</q> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n8"><i>Quote not reprinted: this page already repeats as much of this article as we allow.</i> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n9"><i>Quote not reprinted: this page already repeats as much of this article as we allow.</i> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n10"><i>Quote not reprinted: this page already repeats as much of this article as we allow.</i> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n11"><i>Quote not reprinted: this page already repeats as much of this article as we allow.</i> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n12"><i>Quote not reprinted: this page already repeats as much of this article as we allow.</i> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li><li id="n13"><i>Quote not reprinted: this page already repeats as much of this article as we allow.</i> — <span class="who">Zvi Mowshowitz</span>, <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li></ol>
+<h2>Who reported it</h2>
+<div class="card story"><ul><li><span class="who">Zvi Mowshowitz</span><span class="role" title="Mostly quotes the open letter, with brief praise.">repeats Shaya Zarkesh</span>: Shaya Zarkesh&#x27;s open letter argues Anthropic has accelerated the race and hampered cooperation, urging it to trust and collaborate with OpenAI. <span class="meta">(<a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a>)</span></li><li><span class="who">Latent Space</span><span class="role" title="One-line summary of Zarkesh&#x27;s letter, citing his post.">repeats Shaya Zarkesh</span>: Former Anthropic employee Shaya Zarkesh argues rivals&#x27; safety moves are read as strategic rather than sincere. Critics call FLOP thresholds poorly motivated and label the distillation stance ladder-pulling. <span class="meta">(<a href="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/" target="_blank">[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?</a>)</span></li></ul></div>
+<h2>Facts and takes</h2>
+<div class="note">No checked facts or takes on this story yet.</div>
+<h2>Timeline</h2>
+<ul class="plain"><li><span class="meta">Dec 2 00:02 UTC</span> · <span class="who">Latent Space</span>: <a href="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/" target="_blank">[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?</a></li><li><span class="meta">Dec 3 15:29 UTC</span> · <span class="who">Zvi Mowshowitz</span>: <a href="https://thezvi.substack.com/p/ai-197-beware-the-handover" target="_blank">AI #197: Beware the Handover</a></li></ul>
+<div class="note">Built 2026-12-04 16:58 UTC. Facts and quotes say who states them, not that they are true.</div>
+</main><script data-goatcounter="https://bogdanmitu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>

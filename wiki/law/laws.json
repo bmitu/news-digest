@@ -43,6 +43,25 @@
    },
    {
     "args": {
+     "by": "European Commission",
+     "law": "AI Act",
+     "status": "first proposal tabled April 2021, talks closed in 2024",
+     "date": "2021-04"
+    },
+    "quote": "the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027",
+    "source": "EU Digital Strategy",
+    "title": "EU ban on AI ‘nudification' apps starts to apply",
+    "link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "published": "2026-12-02T08:58:00+00:00",
+    "item": "053524ef6bc6",
+    "eid": "E63695db7",
+    "group": "European Union",
+    "place": "",
+    "date": "2021-04",
+    "stage": "proposed"
+   },
+   {
+    "args": {
      "by": "AI Office",
      "law": "AI Act request channel for national fundamental rights authorities",
      "status": "set up"
@@ -110,7 +129,7 @@
    "European Commission",
    "European Union"
   ],
-  "reported": "2026-11-24"
+  "reported": "2026-12-02"
  },
  {
   "group": "United States (federal)",
@@ -242,6 +261,24 @@
     "place": "",
     "date": null,
     "stage": "in force"
+   },
+   {
+    "args": {
+     "by": "U.S.",
+     "law": "restrictions on the sale of its most powerful chips to Chinese entities",
+     "status": "faces",
+     "where": "U.S."
+    },
+    "quote": "But as an American company, Nvidia faces government restrictions on the sale of its most powerful chips to Chinese entities.",
+    "source": "TechCrunch",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "published": "2026-12-01T23:45:58+00:00",
+    "item": "1d4e63292176",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
    }
   ],
   "ids": [],
@@ -259,7 +296,7 @@
    "United States",
    "Washington"
   ],
-  "reported": "2026-11-25"
+  "reported": "2026-12-01"
  },
  {
   "group": "Other countries",
@@ -1266,6 +1303,25 @@
   "reports": [
    {
     "args": {
+     "by": "President Donald Trump",
+     "law": "permission to sell its advanced H200 AI chips to China",
+     "status": "granted",
+     "where": "U.S.",
+     "date": "December 2025"
+    },
+    "quote": "President Trump granted Nvidia permission to sell its advanced H200 AI chips to China in December 2025 in exchange for a cut of the export sales",
+    "source": "TechCrunch",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "published": "2026-12-01T23:45:58+00:00",
+    "item": "1d4e63292176",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2025-12",
+    "stage": "passed"
+   },
+   {
+    "args": {
      "by": "Donald Trump",
      "law": "permission for Nvidia to sell its advanced H200 AI chips to China in exchange for a cut of the export sales",
      "status": "granted",
@@ -1386,9 +1442,10 @@
   "by": [
    "Donald Trump",
    "Howard Lutnick",
+   "President Donald Trump",
    "Trump Administration"
   ],
-  "reported": "2026-11-23"
+  "reported": "2026-12-01"
  },
  {
   "group": "United States (federal)",
@@ -1731,6 +1788,41 @@
    "China"
   ],
   "reported": "2026-11-12"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "California",
+     "law": "California’s frontier AI law",
+     "status": "on the books since January",
+     "where": "California",
+     "date": "January"
+    },
+    "quote": "California’s frontier AI law has been on the books since January",
+    "source": "Transformer",
+    "title": "Rep. Trahan: Voters want rules for AI. Democrats are ready to write them",
+    "link": "https://www.transformernews.ai/p/rep-lori-trahan-voters-ai-rules-democrats-democratic-party-frontier",
+    "published": "2026-12-02T16:03:31+00:00",
+    "item": "8317c67883ed",
+    "group": "US states and cities",
+    "place": "California",
+    "date": "2026-01",
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": "2026-01",
+  "id": "L9a5f709d",
+  "stage": "as reported",
+  "stage_status": "on the books since January",
+  "name": "California’s frontier AI law",
+  "by": [
+   "California"
+  ],
+  "reported": "2026-12-02"
  },
  {
   "group": "US states and cities",
@@ -2096,6 +2188,43 @@
   "reported": "2026-11-05"
  },
  {
+  "group": "European Union",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "European Union",
+     "law": "first rewrite of the bloc’s 2024 Artificial Intelligence Act",
+     "status": "approved",
+     "date": "2026-05"
+    },
+    "quote": "as part of the first rewrite of the bloc’s 2024 Artificial Intelligence Act, approved in May",
+    "source": "Politico EU tech",
+    "title": "Europe’s ‘nudifier’ ban tests limits of policing AI-powered internet",
+    "link": "https://www.politico.eu/article/europes-ban-on-nudifier-apps-tests-limits-of-policing-ai-powered-internet/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "published": "2026-12-02T15:03:09+00:00",
+    "item": "4f11a50355e7",
+    "eid": "Ead2a8327",
+    "group": "European Union",
+    "place": "",
+    "date": "2026-05",
+    "stage": "passed"
+   }
+  ],
+  "ids": [
+   "artificial intelligence act"
+  ],
+  "date": "2026-05",
+  "id": "Lc3488e12",
+  "stage": "passed",
+  "stage_status": "approved",
+  "name": "first rewrite of the bloc’s 2024 Artificial Intelligence Act",
+  "by": [
+   "European Union"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
   "group": "US states and cities",
   "place": "Alaska",
   "reports": [
@@ -2311,6 +2440,25 @@
     "place": "",
     "date": null,
     "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "Rep. Jay Obernolte",
+     "law": "the bipartisan FRONTIER Act",
+     "status": "introduced",
+     "where": "US",
+     "date": "this summer"
+    },
+    "quote": "the bipartisan FRONTIER Act that Rep. Jay Obernolte and I introduced this summer",
+    "source": "Transformer",
+    "title": "Rep. Trahan: Voters want rules for AI. Democrats are ready to write them",
+    "link": "https://www.transformernews.ai/p/rep-lori-trahan-voters-ai-rules-democrats-democratic-party-frontier",
+    "published": "2026-12-02T16:03:31+00:00",
+    "item": "8317c67883ed",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
    }
   ],
   "ids": [
@@ -2324,9 +2472,10 @@
   "by": [
    "Jay Obernolte",
    "Obernolte",
+   "Rep. Jay Obernolte",
    "Trahan"
   ],
-  "reported": "2026-11-13"
+  "reported": "2026-12-02"
  },
  {
   "group": "United States (federal)",
@@ -2881,6 +3030,25 @@
   "reports": [
    {
     "args": {
+     "by": "New York City officials",
+     "law": "one-year moratorium on student-facing AI tools in elementary and middle schools",
+     "status": "announced",
+     "date": "2026-09"
+    },
+    "quote": "In September, New York City officials announced a one-year moratorium on student-facing AI tools in elementary and middle schools.",
+    "source": "EdSurge",
+    "title": "Microsoft Pledges to Bake Safety Into Its AI for Schools. Some Observers Want More.",
+    "link": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more",
+    "published": "2026-12-02T00:00:00+00:00",
+    "item": "4f2105a17393",
+    "eid": "E53af18f4",
+    "group": "US states and cities",
+    "place": "New York (New York City)",
+    "date": "2026-09",
+    "stage": "passed"
+   },
+   {
+    "args": {
      "by": "New York City public schools",
      "law": "student use of AI tools",
      "status": "paused",
@@ -2897,18 +3065,57 @@
     "place": "New York (New York City)",
     "date": "2026-09",
     "stage": "stopped"
+   },
+   {
+    "args": {
+     "by": "New York City Public Schools",
+     "law": "one-year moratorium on student-facing generative AI",
+     "status": "in force, months into the one-year period"
+    },
+    "quote": "New York City Public Schools is months into a one-year moratorium on student-facing generative AI",
+    "source": "EdSurge",
+    "title": "Google Says Schools Can’t Have Search Without AI. Some Are Finding a Way.",
+    "link": "https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way",
+    "published": "2026-11-19T00:00:00+00:00",
+    "item": "36be858849fe",
+    "eid": "Efa7c71d0",
+    "group": "US states and cities",
+    "place": "New York (New York City)",
+    "date": null,
+    "stage": "in force"
+   },
+   {
+    "args": {
+     "by": "New York City schools",
+     "law": "banned student-facing generative AI, including chatbots in elementary and middle school and restricted AI in high school",
+     "status": "in effect"
+    },
+    "quote": "For this school year, New York City schools banned student-facing generative AI, including chatbots in elementary and middle school and restricted AI in high school",
+    "source": "Chalkbeat",
+    "title": "Google threatens to cut search access for schools that ban AI. How NYC is fighting back. ",
+    "link": "https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/",
+    "published": "2026-12-03T21:51:02+00:00",
+    "item": "813b8738ed66",
+    "eid": "E59103bc6",
+    "group": "US states and cities",
+    "place": "New York (New York City)",
+    "date": null,
+    "stage": "in force"
    }
   ],
   "ids": [],
   "date": "2026-09",
-  "id": "L8997b95c",
+  "id": "L8f770c0e",
   "stage": "stopped",
   "stage_status": "paused",
-  "name": "student use of AI tools",
+  "name": "banned student-facing generative AI, including chatbots in elementary and middle school and restricted AI in high school",
   "by": [
-   "New York City public schools"
+   "New York City Public Schools",
+   "New York City officials",
+   "New York City public schools",
+   "New York City schools"
   ],
-  "reported": "2026-11-30"
+  "reported": "2026-12-03"
  },
  {
   "group": "US states and cities",
@@ -5166,17 +5373,38 @@
     "place": "",
     "date": null,
     "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "Congress",
+     "law": "AI Overwatch Act: would allow Congress to block advanced AI chip exports to U.S. foreign adversaries",
+     "status": "introduced; included in NDAA manager's amendments, NDAA still needs to pass by end of year"
+    },
+    "quote": "The latest language that lawmakers are circulating would ban sales of the most advanced AI chips to China and other U.S. adversaries.",
+    "source": "Politico EU tech",
+    "title": "Chip industry pays the price as Nvidia fallout mounts",
+    "link": "https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "published": "2026-12-03T06:36:06+00:00",
+    "item": "f7ba901c309a",
+    "eid": "E93015f5b",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
    }
   ],
-  "ids": [],
+  "ids": [
+   "ai overwatch act"
+  ],
   "date": "2026-11-19",
   "id": "L0611d30a",
   "stage": "stopped",
   "stage_status": "new rules, may block",
-  "name": "rule change closing a loophole that let foreign rivals bypass export curbs on advanced computer chips by renting remote access from data centers in Indonesia, Malaysia, Singapore, Thailand, and Brazil",
+  "name": "AI Overwatch Act: would allow Congress to block advanced AI chip exports to U.S. foreign adversaries",
   "by": [
    "BIS",
    "Commerce Department",
+   "Congress",
    "Department of Commerce",
    "Scott Bessent",
    "Trump Administration",
@@ -5188,7 +5416,7 @@
    "United States",
    "Washington"
   ],
-  "reported": "2026-11-30"
+  "reported": "2026-12-03"
  },
  {
   "group": "United States (federal)",
@@ -7186,6 +7414,40 @@
   "reported": "2026-11-03"
  },
  {
+  "group": "US states and cities",
+  "place": "New York (NYC)",
+  "reports": [
+   {
+    "args": {
+     "by": "NYC",
+     "law": "bans AI use for students until they reach high school",
+     "status": "bans",
+     "where": "NYC"
+    },
+    "quote": "NYC bans AI use for students until they reach high school",
+    "source": "The Verge",
+    "title": "Google is entirely disabling Search in schools that don&#8217;t want AI",
+    "link": "https://www.theverge.com/tech/1025411/google-turn-off-search-ai-features",
+    "published": "2026-11-03T12:00:04-05:00",
+    "item": "0eaf3e3a7544",
+    "group": "US states and cities",
+    "place": "New York (NYC)",
+    "date": null,
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "La4d21f09",
+  "stage": "in force",
+  "stage_status": "bans",
+  "name": "bans AI use for students until they reach high school",
+  "by": [
+   "NYC"
+  ],
+  "reported": "2026-11-03"
+ },
+ {
   "group": "Other countries",
   "place": "Brazil",
   "reports": [
@@ -7218,6 +7480,127 @@
    "Brazil"
   ],
   "reported": "2026-11-03"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Abdul El-Sayed",
+     "law": "an international treaty",
+     "status": "calling for"
+    },
+    "quote": "Abdul El-Sayed as full Pause AI Senator-elect calling for an international treaty",
+    "source": "Zvi",
+    "title": "AI #193: Progress May Dramatically Accelerate",
+    "link": "https://thezvi.substack.com/p/ai-193-progress-may-dramatically",
+    "published": "2026-11-05T18:37:37+00:00",
+    "item": "a92b5b62958b",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L5ed2488a",
+  "stage": "as reported",
+  "stage_status": "calling for",
+  "name": "an international treaty",
+  "by": [
+   "Abdul El-Sayed"
+  ],
+  "reported": "2026-11-05"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Yassamin Ansari",
+     "law": "a pause on advanced AI development",
+     "status": "needs to be top of the Democratic agenda on day 1",
+     "where": "US"
+    },
+    "quote": "Congresswoman Yassamin Ansari: Top of the Democratic agenda on day 1 needs to be a pause on advanced AI development",
+    "source": "Zvi",
+    "title": "AI #193: Progress May Dramatically Accelerate",
+    "link": "https://thezvi.substack.com/p/ai-193-progress-may-dramatically",
+    "published": "2026-11-05T18:37:37+00:00",
+    "item": "a92b5b62958b",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "Bernie Sanders",
+     "law": "legislation is passed that pauses advanced AI and bans superintelligence",
+     "status": "advocating",
+     "where": "U.S.",
+     "date": "Wednesday"
+    },
+    "quote": "“In the coming weeks, I look forward to working with my colleagues to see that legislation is passed that pauses advanced AI and bans superintelligence,” Sanders said.",
+    "source": "TechCrunch",
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "published": "2026-12-02T20:46:53+00:00",
+    "item": "757b7357537d",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2026-12-02",
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": "2026-12-02",
+  "id": "L888dc16c",
+  "stage": "as reported",
+  "stage_status": "advocating",
+  "name": "legislation is passed that pauses advanced AI and bans superintelligence",
+  "by": [
+   "Bernie Sanders",
+   "Yassamin Ansari"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Yassamin Ansari",
+     "law": "a ban on artificial superintelligence",
+     "status": "needs to be top of the Democratic agenda on day 1",
+     "where": "US"
+    },
+    "quote": "Congresswoman Yassamin Ansari: Top of the Democratic agenda on day 1 needs to be a pause on advanced AI development, regulation of this out of control industry, and a ban on artificial superintelligence.",
+    "source": "Zvi",
+    "title": "AI #193: Progress May Dramatically Accelerate",
+    "link": "https://thezvi.substack.com/p/ai-193-progress-may-dramatically",
+    "published": "2026-11-05T18:37:37+00:00",
+    "item": "a92b5b62958b",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L00734a3e",
+  "stage": "as reported",
+  "stage_status": "needs to be top of the Democratic agenda on day 1",
+  "name": "a ban on artificial superintelligence",
+  "by": [
+   "Yassamin Ansari"
+  ],
+  "reported": "2026-11-05"
  },
  {
   "group": "United States (federal)",
@@ -7386,6 +7769,175 @@
   "name": "a pause on data center projects",
   "by": [
    "Milwaukee"
+  ],
+  "reported": "2026-11-06"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "California",
+     "law": "routine disclosure requirements",
+     "status": "already codified",
+     "where": "California"
+    },
+    "quote": "routine disclosure requirements already codified in states such as California and New York",
+    "source": "Transformer",
+    "title": "Will Democrats splinter on AI?",
+    "link": "https://www.transformernews.ai/p/will-democrats-splinter-on-ai",
+    "published": "2026-11-06T15:39:50+00:00",
+    "item": "75136451466e",
+    "group": "US states and cities",
+    "place": "California",
+    "date": null,
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L1b8dbe1e",
+  "stage": "in force",
+  "stage_status": "already codified",
+  "name": "routine disclosure requirements",
+  "by": [
+   "California"
+  ],
+  "reported": "2026-11-06"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Trump administration",
+     "law": "voluntary frontier AI testing framework",
+     "status": "voluntary"
+    },
+    "quote": "The Trump administration refused to release documents on its voluntary frontier AI testing framework",
+    "source": "Transformer",
+    "title": "Will Democrats splinter on AI?",
+    "link": "https://www.transformernews.ai/p/will-democrats-splinter-on-ai",
+    "published": "2026-11-06T15:39:50+00:00",
+    "item": "75136451466e",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L76fcc13c",
+  "stage": "as reported",
+  "stage_status": "voluntary",
+  "name": "voluntary frontier AI testing framework",
+  "by": [
+   "Trump administration"
+  ],
+  "reported": "2026-11-06"
+ },
+ {
+  "group": "China",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "China",
+     "law": "comprehensive AI safety regulations",
+     "status": "announced plans",
+     "where": "China"
+    },
+    "quote": "China announced plans for comprehensive AI safety regulations covering the full model life cycle",
+    "source": "Transformer",
+    "title": "Will Democrats splinter on AI?",
+    "link": "https://www.transformernews.ai/p/will-democrats-splinter-on-ai",
+    "published": "2026-11-06T15:39:50+00:00",
+    "item": "75136451466e",
+    "group": "China",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L57c2f8d4",
+  "stage": "passed",
+  "stage_status": "announced plans",
+  "name": "comprehensive AI safety regulations",
+  "by": [
+   "China"
+  ],
+  "reported": "2026-11-06"
+ },
+ {
+  "group": "China",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "China",
+     "law": "large-scale import approval of Nvidia H200 chips",
+     "status": "withholds",
+     "where": "China"
+    },
+    "quote": "Around 600,000 Nvidia H200 chips are reportedly stockpiled in Hong Kong awaiting shipping to China as Beijing withholds large-scale import approval.",
+    "source": "Transformer",
+    "title": "Will Democrats splinter on AI?",
+    "link": "https://www.transformernews.ai/p/will-democrats-splinter-on-ai",
+    "published": "2026-11-06T15:39:50+00:00",
+    "item": "75136451466e",
+    "group": "China",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L4201c999",
+  "stage": "as reported",
+  "stage_status": "withholds",
+  "name": "large-scale import approval of Nvidia H200 chips",
+  "by": [
+   "China"
+  ],
+  "reported": "2026-11-06"
+ },
+ {
+  "group": "United Kingdom",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "UK government",
+     "law": "seven AI principles prioritizing British interests",
+     "status": "reportedly agreed",
+     "where": "UK"
+    },
+    "quote": "The UK government has reportedly agreed on seven AI principles prioritizing British interests",
+    "source": "Transformer",
+    "title": "Will Democrats splinter on AI?",
+    "link": "https://www.transformernews.ai/p/will-democrats-splinter-on-ai",
+    "published": "2026-11-06T15:39:50+00:00",
+    "item": "75136451466e",
+    "group": "United Kingdom",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L68fd9d00",
+  "stage": "passed",
+  "stage_status": "reportedly agreed",
+  "name": "seven AI principles prioritizing British interests",
+  "by": [
+   "UK government"
   ],
   "reported": "2026-11-06"
  },
@@ -8197,6 +8749,74 @@
   "reported": "2026-11-12"
  },
  {
+  "group": "US states and cities",
+  "place": "California (Los Angeles)",
+  "reports": [
+   {
+    "args": {
+     "by": "Los Angeles",
+     "law": "banning AI in schools",
+     "status": "cautiously banning",
+     "where": "Los Angeles"
+    },
+    "quote": "it will join cities like Los Angeles and New York City in cautiously banning AI in schools",
+    "source": "Ars Technica",
+    "title": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
+    "link": "https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/",
+    "published": "2026-11-12T18:57:45+00:00",
+    "item": "3a3ea46b43b8",
+    "group": "US states and cities",
+    "place": "California (Los Angeles)",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Ld5aa9aef",
+  "stage": "as reported",
+  "stage_status": "cautiously banning",
+  "name": "banning AI in schools",
+  "by": [
+   "Los Angeles"
+  ],
+  "reported": "2026-11-12"
+ },
+ {
+  "group": "US states and cities",
+  "place": "Illinois (Chicago)",
+  "reports": [
+   {
+    "args": {
+     "by": "Karen Zaccor",
+     "law": "an AI moratorium in schools",
+     "status": "pushing for",
+     "where": "Chicago"
+    },
+    "quote": "In Chicago, a recently re-elected CPS school board member, Karen Zaccor, is pushing for an AI moratorium in schools",
+    "source": "Ars Technica",
+    "title": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
+    "link": "https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/",
+    "published": "2026-11-12T18:57:45+00:00",
+    "item": "3a3ea46b43b8",
+    "group": "US states and cities",
+    "place": "Illinois (Chicago)",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "La559eeba",
+  "stage": "proposed",
+  "stage_status": "pushing for",
+  "name": "an AI moratorium in schools",
+  "by": [
+   "Karen Zaccor"
+  ],
+  "reported": "2026-11-12"
+ },
+ {
   "group": "United States (federal)",
   "place": "",
   "reports": [
@@ -8387,6 +9007,40 @@
    "Congress"
   ],
   "reported": "2026-11-15"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California (Los Angeles)",
+  "reports": [
+   {
+    "args": {
+     "by": "Los Angeles Unified",
+     "law": "bans on AI in the classroom",
+     "status": "agreed to",
+     "where": "Los Angeles"
+    },
+    "quote": "districts including Los Angeles Unified, Seattle Public Schools and New York City Public Schools recently agreed to bans on AI in the classroom",
+    "source": "text.npr.org",
+    "title": "Why is Google cutting off Search from AI-free schools? Here are some theories",
+    "link": "https://text.npr.org/nx-s1-6029408",
+    "published": "2026-11-13T15:29:10+00:00",
+    "item": "1a40aa14a5bc",
+    "group": "US states and cities",
+    "place": "California (Los Angeles)",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lcd037042",
+  "stage": "passed",
+  "stage_status": "agreed to",
+  "name": "bans on AI in the classroom",
+  "by": [
+   "Los Angeles Unified"
+  ],
+  "reported": "2026-11-13"
  },
  {
   "group": "US states and cities",
@@ -8997,18 +9651,75 @@
     "place": "",
     "date": null,
     "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "House",
+     "law": "a 10-year ban on state AI laws",
+     "status": "passed the House",
+     "where": "US"
+    },
+    "quote": "It passed the House before the Senate stripped it out on a 99-1 vote.",
+    "source": "Transformer",
+    "title": "Rep. Trahan: Voters want rules for AI. Democrats are ready to write them",
+    "link": "https://www.transformernews.ai/p/rep-lori-trahan-voters-ai-rules-democrats-democratic-party-frontier",
+    "published": "2026-12-02T16:03:31+00:00",
+    "item": "8317c67883ed",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "White House",
+     "law": "a 10-year ban on state AI laws",
+     "status": "tried to insert into a defense bill and failed",
+     "where": "US"
+    },
+    "quote": "The White House then tried to insert that same ban into a defense bill and, when that failed",
+    "source": "Transformer",
+    "title": "Rep. Trahan: Voters want rules for AI. Democrats are ready to write them",
+    "link": "https://www.transformernews.ai/p/rep-lori-trahan-voters-ai-rules-democrats-democratic-party-frontier",
+    "published": "2026-12-02T16:03:31+00:00",
+    "item": "8317c67883ed",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "stopped"
+   },
+   {
+    "args": {
+     "by": "Republicans",
+     "law": "a 10-year ban on state AI laws",
+     "status": "tucked into their One Big Beautiful Bill",
+     "where": "US",
+     "date": "Last year"
+    },
+    "quote": "Last year, Republicans tucked a 10-year ban on state AI laws into their One Big Beautiful Bill.",
+    "source": "Transformer",
+    "title": "Rep. Trahan: Voters want rules for AI. Democrats are ready to write them",
+    "link": "https://www.transformernews.ai/p/rep-lori-trahan-voters-ai-rules-democrats-democratic-party-frontier",
+    "published": "2026-12-02T16:03:31+00:00",
+    "item": "8317c67883ed",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
    }
   ],
   "ids": [],
   "date": null,
   "id": "L5c6782f2",
-  "stage": "passed",
-  "stage_status": "passed the House",
+  "stage": "stopped",
+  "stage_status": "tried to insert into a defense bill and failed",
   "name": "10-year moratorium on any state-level AI policy",
   "by": [
-   "House"
+   "House",
+   "Republicans",
+   "White House"
   ],
-  "reported": "2026-11-16"
+  "reported": "2026-12-02"
  },
  {
   "group": "United States (federal)",
@@ -9501,6 +10212,40 @@
   "reported": "2026-11-23"
  },
  {
+  "group": "US states and cities",
+  "place": "New York (New York City)",
+  "reports": [
+   {
+    "args": {
+     "by": "Zohran Mamdani",
+     "law": "a policy that barred 2-K-8 students from using AI in the classroom",
+     "status": "announced",
+     "where": "New York City"
+    },
+    "quote": "Mamdani had recently announced a policy that barred 2-K-8 students from using AI in the classroom.",
+    "source": "The Verge",
+    "title": "The nation’s largest school districts consider ditching Google Search",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
+    "published": "2026-11-18T18:18:35-05:00",
+    "item": "b429cb510b69",
+    "group": "US states and cities",
+    "place": "New York (New York City)",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L75d4cdb1",
+  "stage": "passed",
+  "stage_status": "announced",
+  "name": "a policy that barred 2-K-8 students from using AI in the classroom",
+  "by": [
+   "Zohran Mamdani"
+  ],
+  "reported": "2026-11-18"
+ },
+ {
   "group": "United States (federal)",
   "place": "",
   "reports": [
@@ -9532,40 +10277,6 @@
   "name": "legislation requiring publicly traded companies to disclose more information about AI",
   "by": [
    "Senate"
-  ],
-  "reported": "2026-11-19"
- },
- {
-  "group": "US states and cities",
-  "place": "New York (New York City)",
-  "reports": [
-   {
-    "args": {
-     "by": "New York City Public Schools",
-     "law": "one-year moratorium on student-facing generative AI",
-     "status": "in force, months into the one-year period"
-    },
-    "quote": "New York City Public Schools is months into a one-year moratorium on student-facing generative AI",
-    "source": "EdSurge",
-    "title": "Google Says Schools Can’t Have Search Without AI. Some Are Finding a Way.",
-    "link": "https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way",
-    "published": "2026-11-19T00:00:00+00:00",
-    "item": "36be858849fe",
-    "eid": "Efa7c71d0",
-    "group": "US states and cities",
-    "place": "New York (New York City)",
-    "date": null,
-    "stage": "in force"
-   }
-  ],
-  "ids": [],
-  "date": null,
-  "id": "L8f770c0e",
-  "stage": "in force",
-  "stage_status": "in force, months into the one-year period",
-  "name": "one-year moratorium on student-facing generative AI",
-  "by": [
-   "New York City Public Schools"
   ],
   "reported": "2026-11-19"
  },
@@ -10344,19 +11055,38 @@
     "place": "New York",
     "date": null,
     "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "New York State",
+     "law": "five-year moratorium on the manufacturing, distribution, and sale of toys in New York with embedded or integrated AI chatbots",
+     "status": "signed"
+    },
+    "quote": "she’d signed new legislation ( S.9408A/A.11144B), that places a five-year moratorium on the manufacturing, distribution, and sale of toys in New York with embedded or integrated AI chatbots",
+    "source": "Techdirt",
+    "title": "NY State Issues 5 Year Ban On AI Chatbot Toys After Plushies Dole Out Info On Gang Rape",
+    "link": "https://www.techdirt.com/2026/12/03/ny-state-issues-5-year-ban-on-ai-chatbot-toys-after-plushies-dole-out-info-on-gang-rape/",
+    "published": "2026-12-03T21:29:42+00:00",
+    "item": "3810d3dac49a",
+    "eid": "E6ecb9ba0",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "passed"
    }
   ],
   "ids": [],
   "date": null,
   "id": "Lc20e0766",
   "stage": "passed",
-  "stage_status": "takes effect 90 days after signing",
-  "name": "five-year moratorium on toys with embedded or integrated AI chatbots",
+  "stage_status": "signed",
+  "name": "five-year moratorium on the manufacturing, distribution, and sale of toys in New York with embedded or integrated AI chatbots",
   "by": [
    "Governor Kathy Hochul",
+   "New York State",
    "Senate"
   ],
-  "reported": "2026-11-24"
+  "reported": "2026-12-03"
  },
  {
   "group": "US states and cities",
@@ -11042,6 +11772,41 @@
   "reported": "2026-11-30"
  },
  {
+  "group": "China",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "China",
+     "law": "export controls on some legged robot-related items",
+     "status": "announced; effective from Dec. 29",
+     "date": "2026-11-30"
+    },
+    "quote": "China to impose export controls on some legged robot-related items from Dec. 29",
+    "source": "OECD AI Incidents Monitor",
+    "title": "China Imposes Export Controls on Dual-Use AI-Enabled Robots and Software - OECD.AI",
+    "link": "https://oecd.ai/en/incidents/2026-11-30-f96e",
+    "published": "2026-11-30T00:00:00+00:00",
+    "item": "e2732a2103a1",
+    "eid": "E02044e1e",
+    "group": "China",
+    "place": "",
+    "date": "2026-11-30",
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": "2026-11-30",
+  "id": "La1e8b6c8",
+  "stage": "in force",
+  "stage_status": "announced; effective from Dec. 29",
+  "name": "export controls on some legged robot-related items",
+  "by": [
+   "China"
+  ],
+  "reported": "2026-11-30"
+ },
+ {
   "group": "United States (federal)",
   "place": "",
   "reports": [
@@ -11196,6 +11961,757 @@
    "Federal Communications Commission"
   ],
   "reported": "2026-11-30"
+ },
+ {
+  "group": "European Union",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "European Union",
+     "law": "Artificial Intelligence (AI) Act ban on AI systems generating non-consensual sexually explicit and intimate content and child sexual abuse material",
+     "status": "applies",
+     "date": "2026-12"
+    },
+    "quote": "From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material.",
+    "source": "EU Digital Strategy",
+    "title": "EU ban on AI ‘nudification' apps starts to apply",
+    "link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "published": "2026-12-02T08:58:00+00:00",
+    "item": "053524ef6bc6",
+    "eid": "E2550c0cc",
+    "group": "European Union",
+    "place": "",
+    "date": "2026-12",
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": "2026-12",
+  "id": "L2d6a84a5",
+  "stage": "in force",
+  "stage_status": "applies",
+  "name": "Artificial Intelligence (AI) Act ban on AI systems generating non-consensual sexually explicit and intimate content and child sexual abuse material",
+  "by": [
+   "European Union"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
+  "group": "European Union",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "European Union",
+     "law": "Prohibition on placing on the market, putting into service, or using AI systems that generate non-consensual sexually explicit content in the EU",
+     "status": "applies",
+     "date": "2026-12"
+    },
+    "quote": "Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU.",
+    "source": "EU Digital Strategy",
+    "title": "EU ban on AI ‘nudification' apps starts to apply",
+    "link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "published": "2026-12-02T08:58:00+00:00",
+    "item": "053524ef6bc6",
+    "eid": "E32fb2c65",
+    "group": "European Union",
+    "place": "",
+    "date": "2026-12",
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": "2026-12",
+  "id": "Ldb52bb02",
+  "stage": "in force",
+  "stage_status": "applies",
+  "name": "Prohibition on placing on the market, putting into service, or using AI systems that generate non-consensual sexually explicit content in the EU",
+  "by": [
+   "European Union"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
+  "group": "European Union",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "European Union",
+     "law": "ban on sexualized deepfakes",
+     "status": "in force",
+     "date": "2026-12-02"
+    },
+    "quote": "The European Union’s ban on sexualized deepfakes, which came into force Wednesday",
+    "source": "Politico EU tech",
+    "title": "Europe’s ‘nudifier’ ban tests limits of policing AI-powered internet",
+    "link": "https://www.politico.eu/article/europes-ban-on-nudifier-apps-tests-limits-of-policing-ai-powered-internet/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "published": "2026-12-02T15:03:09+00:00",
+    "item": "4f11a50355e7",
+    "eid": "E538f041f",
+    "group": "European Union",
+    "place": "",
+    "date": "2026-12-02",
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": "2026-12-02",
+  "id": "Le8222de7",
+  "stage": "in force",
+  "stage_status": "in force",
+  "name": "ban on sexualized deepfakes",
+  "by": [
+   "European Union"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Congressman Ted Lieu",
+     "law": "AI Kill Switch Act",
+     "status": "introduced",
+     "where": "America"
+    },
+    "quote": "the AI Kill Switch Act, which I introduced with Democrat Congressman Ted Lieu",
+    "source": "Transformer",
+    "title": "Rep. Moran: Republicans can help America win the AI race safely",
+    "link": "https://www.transformernews.ai/p/rep-nathaniel-moran-republicans-america-ai-kill-switch-china",
+    "published": "2026-12-02T16:01:53+00:00",
+    "item": "ed4e7453dcc1",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [
+   "ai kill switch act"
+  ],
+  "date": null,
+  "id": "L88cdebeb",
+  "stage": "proposed",
+  "stage_status": "introduced",
+  "name": "AI Kill Switch Act",
+  "by": [
+   "Congressman Ted Lieu"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "White House",
+     "law": "order to the Justice Department to go after states that had passed their own AI protections",
+     "status": "ordered",
+     "where": "US"
+    },
+    "quote": "The White House then tried to insert that same ban into a defense bill and, when that failed, ordered the Justice Department to go after states that had passed their own AI protections.",
+    "source": "Transformer",
+    "title": "Rep. Trahan: Voters want rules for AI. Democrats are ready to write them",
+    "link": "https://www.transformernews.ai/p/rep-lori-trahan-voters-ai-rules-democrats-democratic-party-frontier",
+    "published": "2026-12-02T16:03:31+00:00",
+    "item": "8317c67883ed",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L47eaf215",
+  "stage": "passed",
+  "stage_status": "ordered",
+  "name": "order to the Justice Department to go after states that had passed their own AI protections",
+  "by": [
+   "White House"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
+  "group": "US states and cities",
+  "place": "Illinois",
+  "reports": [
+   {
+    "args": {
+     "by": "Illinois",
+     "law": "the nation’s first law requiring annual independent safety audits of frontier AI labs",
+     "status": "has",
+     "where": "Illinois"
+    },
+    "quote": "Illinois would not have the nation’s first law requiring annual independent safety audits of frontier AI labs",
+    "source": "Transformer",
+    "title": "Rep. Trahan: Voters want rules for AI. Democrats are ready to write them",
+    "link": "https://www.transformernews.ai/p/rep-lori-trahan-voters-ai-rules-democrats-democratic-party-frontier",
+    "published": "2026-12-02T16:03:31+00:00",
+    "item": "8317c67883ed",
+    "group": "US states and cities",
+    "place": "Illinois",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L67676056",
+  "stage": "as reported",
+  "stage_status": "has",
+  "name": "the nation’s first law requiring annual independent safety audits of frontier AI labs",
+  "by": [
+   "Illinois"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Commerce Department",
+     "law": "export controls to prevent some of these chips from entering or being accessed by China",
+     "status": "in place",
+     "where": "U.S."
+    },
+    "quote": "The Commerce Department already has a number of export controls in place to prevent some of these chips from entering or being accessed by China",
+    "source": "npr.org",
+    "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+    "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+    "published": "2026-12-02T16:47:26+00:00",
+    "item": "df1abbbc2a4f",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lcf06f7ff",
+  "stage": "in force",
+  "stage_status": "in place",
+  "name": "export controls to prevent some of these chips from entering or being accessed by China",
+  "by": [
+   "Commerce Department"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Congress",
+     "law": "law to prevent full-speed RSI",
+     "status": "working out right now"
+    },
+    "quote": "state legislators and members of Congress are working out right now what kind of law should exist to prevent full-speed RSI",
+    "source": "Dwarkesh",
+    "title": "Anthropic & OpenAI should release their secret internal models",
+    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "published": "2026-12-02T19:23:03+00:00",
+    "item": "de23576704ff",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L215d9a83",
+  "stage": "as reported",
+  "stage_status": "working out right now",
+  "name": "law to prevent full-speed RSI",
+  "by": [
+   "Congress"
+  ],
+  "reported": "2026-12-02"
+ },
+ {
+  "group": "China",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "China's Ministry of Industry and Information Technology",
+     "law": "mandatory ethical standards for humanoid robots, including a 'one-click' switch to disable emotional features, restrictions on excessive emotional companionship, and requirements for explicit user consent before intimate interactions",
+     "status": "proposed"
+    },
+    "quote": "China's Ministry of Industry and Information Technology has proposed mandatory ethical standards for humanoid robots, including a 'one-click' switch to disable emotional features, restrictions on excessive emotional companionship, and requirements for explicit user consent before intimate interactions.",
+    "source": "OECD AI Incidents Monitor",
+    "title": "China Proposes Ethical Standards to Prevent Emotional Dependence on Humanoid Robots - OECD.AI",
+    "link": "https://oecd.ai/en/incidents/2026-12-03-a82b",
+    "published": "2026-12-03T00:00:00+00:00",
+    "item": "f888ed5e8e9c",
+    "eid": "E82dd2b2f",
+    "group": "China",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lf247c9da",
+  "stage": "proposed",
+  "stage_status": "proposed",
+  "name": "mandatory ethical standards for humanoid robots, including a 'one-click' switch to disable emotional features, restrictions on excessive emotional companionship, and requirements for explicit user consent before intimate interactions",
+  "by": [
+   "China's Ministry of Industry and Information Technology"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Bernie Sanders",
+     "law": "a superintelligence ban",
+     "status": "seek to reintroduce",
+     "where": "US"
+    },
+    "quote": "Axios reports Bernie Sanders will declare AI a national emergency on the Senate floor and seek to reintroduce a superintelligence ban",
+    "source": "Latent Space",
+    "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+    "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+    "published": "2026-12-03T06:03:43+00:00",
+    "item": "7a83223e0e4e",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L7cb1535e",
+  "stage": "proposed",
+  "stage_status": "seek to reintroduce",
+  "name": "a superintelligence ban",
+  "by": [
+   "Bernie Sanders"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "Gov. Newsom",
+     "law": "AI safety recommendations",
+     "status": "policy proposal",
+     "where": "California"
+    },
+    "quote": "i already issued a formal Nat Purser™️ take on Gov. Newsom’s AI safety recommendations",
+    "source": "Zvi",
+    "title": "AI #197: Beware the Handover",
+    "link": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+    "published": "2026-12-03T15:29:32+00:00",
+    "item": "d9c08b1ba8ad",
+    "group": "US states and cities",
+    "place": "California",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L8d83679d",
+  "stage": "proposed",
+  "stage_status": "policy proposal",
+  "name": "AI safety recommendations",
+  "by": [
+   "Gov. Newsom"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "Xavier Becerra",
+     "law": "California’s AI safety laws",
+     "status": "intend to strengthen",
+     "where": "California"
+    },
+    "quote": "I intend to strengthen California’s AI safety laws, and build Californians’ trust in AI technology.",
+    "source": "Zvi",
+    "title": "AI #197: Beware the Handover",
+    "link": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+    "published": "2026-12-03T15:29:32+00:00",
+    "item": "d9c08b1ba8ad",
+    "group": "US states and cities",
+    "place": "California",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Le8da1d63",
+  "stage": "as reported",
+  "stage_status": "intend to strengthen",
+  "name": "California’s AI safety laws",
+  "by": [
+   "Xavier Becerra"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "White House",
+     "law": "requirement to be able to shut down sufficiently dangerous models in an emergency",
+     "status": "already does impose"
+    },
+    "quote": "White House already does impose such standards.",
+    "source": "Zvi",
+    "title": "AI #197: Beware the Handover",
+    "link": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+    "published": "2026-12-03T15:29:32+00:00",
+    "item": "d9c08b1ba8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lc14f9065",
+  "stage": "in force",
+  "stage_status": "already does impose",
+  "name": "requirement to be able to shut down sufficiently dangerous models in an emergency",
+  "by": [
+   "White House"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "United States",
+     "law": "U.S. policies designed to limit China",
+     "status": "trying to restrict advanced A.I. technology",
+     "where": "United States"
+    },
+    "quote": "the United States was trying to restrict advanced A.I. technology from reaching its biggest competitor for global supremacy in the field",
+    "source": "Zvi",
+    "title": "AI #197: Beware the Handover",
+    "link": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+    "published": "2026-12-03T15:29:32+00:00",
+    "item": "d9c08b1ba8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Ldfe29c7b",
+  "stage": "proposed",
+  "stage_status": "trying to restrict advanced A.I. technology",
+  "name": "U.S. policies designed to limit China",
+  "by": [
+   "United States"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Trump",
+     "law": "China should not have access to Nvidia Blackwells",
+     "status": "agrees"
+    },
+    "quote": "Trump agrees China should not have access to Nvidia Blackwells.",
+    "source": "Zvi",
+    "title": "AI #197: Beware the Handover",
+    "link": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+    "published": "2026-12-03T15:29:32+00:00",
+    "item": "d9c08b1ba8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L51866dd6",
+  "stage": "as reported",
+  "stage_status": "agrees",
+  "name": "China should not have access to Nvidia Blackwells",
+  "by": [
+   "Trump"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "China",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "China",
+     "law": "export controls on robotics",
+     "status": "issues",
+     "where": "China"
+    },
+    "quote": "China issues export controls on robotics.",
+    "source": "Zvi",
+    "title": "AI #197: Beware the Handover",
+    "link": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+    "published": "2026-12-03T15:29:32+00:00",
+    "item": "d9c08b1ba8ad",
+    "group": "China",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L275321c0",
+  "stage": "as reported",
+  "stage_status": "issues",
+  "name": "export controls on robotics",
+  "by": [
+   "China"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Commerce Department",
+     "law": "Nvidia's exports",
+     "status": "cleared",
+     "where": "America"
+    },
+    "quote": "Trump’s Commerce Department cleared Nvidia’s exports",
+    "source": "TechCrunch",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "published": "2026-12-03T15:48:02+00:00",
+    "item": "01e04018a78a",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L85861a35",
+  "stage": "passed",
+  "stage_status": "cleared",
+  "name": "Nvidia's exports",
+  "by": [
+   "Commerce Department"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Congress",
+     "law": "provisions in last year’s defense bill",
+     "status": "kill those provisions, and he won",
+     "where": "America",
+     "date": "last year"
+    },
+    "quote": "When Congress tried to put a stop to all this in last year’s defense bill, Mr. Huang lobbied hard to kill those provisions, and he won.",
+    "source": "TechCrunch",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "published": "2026-12-03T15:48:02+00:00",
+    "item": "01e04018a78a",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L9a675dd2",
+  "stage": "as reported",
+  "stage_status": "kill those provisions, and he won",
+  "name": "provisions in last year’s defense bill",
+  "by": [
+   "Congress"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "US states and cities",
+  "place": "New York (New York City)",
+  "reports": [
+   {
+    "args": {
+     "by": "New York City schools",
+     "law": "requires all students in grades 9-12 to complete two 45-minute AI literacy modules every year",
+     "status": "required"
+    },
+    "quote": "The city is requiring all students in grades 9-12 to complete two 45-minute AI literacy modules every year",
+    "source": "Chalkbeat",
+    "title": "Google threatens to cut search access for schools that ban AI. How NYC is fighting back. ",
+    "link": "https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/",
+    "published": "2026-12-03T21:51:02+00:00",
+    "item": "813b8738ed66",
+    "eid": "E814f2a70",
+    "group": "US states and cities",
+    "place": "New York (New York City)",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L26bae6f4",
+  "stage": "as reported",
+  "stage_status": "required",
+  "name": "requires all students in grades 9-12 to complete two 45-minute AI literacy modules every year",
+  "by": [
+   "New York City schools"
+  ],
+  "reported": "2026-12-03"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Trump administration’s AI task force",
+     "law": "nonbinding accord with frontier labs",
+     "status": "nonbinding"
+    },
+    "quote": "its nonbinding accord with frontier labs",
+    "source": "Semafor",
+    "title": " Trump AI task force sets first safety control deadlines for frontier labs",
+    "link": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+    "published": "2026-12-04T00:17:51+00:00",
+    "item": "32eeb438d7f4",
+    "eid": "Ea3311ef4",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L3b96c1c7",
+  "stage": "as reported",
+  "stage_status": "nonbinding",
+  "name": "nonbinding accord with frontier labs",
+  "by": [
+   "Trump administration’s AI task force"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Senator Jim Banks",
+     "law": "GAIN AI bill",
+     "status": "bill",
+     "where": "U.S."
+    },
+    "quote": "Senator Jim Banks (R-IN) accused Nvidia of spending millions lobbying against his GAIN AI bill, which aims to give U.S. buyers priority over advanced AI chips before exports to countries of concern.",
+    "source": "TechCrunch",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "published": "2026-12-04T00:35:52+00:00",
+    "item": "8b6fa013cae6",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L197b1517",
+  "stage": "as reported",
+  "stage_status": "bill",
+  "name": "GAIN AI bill",
+  "by": [
+   "Senator Jim Banks"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Commerce Department",
+     "law": "export restrictions on advanced computing chips, semiconductor equipment, and related AI technologies",
+     "status": "imposed"
+    },
+    "quote": "the Commerce Department’s export restrictions on advanced computing chips, semiconductor equipment, and related AI technologies",
+    "source": "The Atlantic",
+    "title": "I Was in Counterintelligence. The Nvidia Scandal Is a Nightmare.",
+    "link": "https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/?utm_source=feed",
+    "published": "2026-12-04T06:00:00-05:00",
+    "item": "3a17843ba530",
+    "eid": "Edd54fd2c",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L82ba70fa",
+  "stage": "in force",
+  "stage_status": "imposed",
+  "name": "export restrictions on advanced computing chips, semiconductor equipment, and related AI technologies",
+  "by": [
+   "Commerce Department"
+  ],
+  "reported": "2026-12-04"
  },
  {
   "group": "US states and cities",
