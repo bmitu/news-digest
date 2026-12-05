@@ -554,7 +554,7 @@
    {
     "args": {
      "by": "European Union",
-     "law": "EU AI Act (Regulation (EU) 2024/1689); defines general purpose AI models with systemic risk as those trained with more than 1025 FLOP",
+     "law": "EU AI Act (Regulation (EU) 2024/1689); defines general purpose AI models with systemic risk as those trained with more than 10²⁵ FLOP",
      "status": "adopted",
      "date": "2024-06"
     },
@@ -573,7 +573,7 @@
    {
     "args": {
      "by": "European Union",
-     "law": "EU AI Act (Regulation (EU) 2024/1689); defines general purpose AI models with systemic risk as those trained with more than 1025 FLOP",
+     "law": "EU AI Act (Regulation (EU) 2024/1689); defines general purpose AI models with systemic risk as those trained with more than 10²⁵ FLOP",
      "status": "adopted",
      "date": "2024-06"
     },
@@ -592,7 +592,7 @@
    {
     "args": {
      "by": "European Union",
-     "law": "EU AI Act (Regulation (EU) 2024/1689); defines general purpose AI models with systemic risk as those trained with more than 1025 FLOP",
+     "law": "EU AI Act (Regulation (EU) 2024/1689); defines general purpose AI models with systemic risk as those trained with more than 10²⁵ FLOP",
      "status": "adopted",
      "date": "2024-06"
     },
@@ -680,6 +680,42 @@
     "place": "",
     "date": null,
     "stage": "in force"
+   },
+   {
+    "args": {
+     "by": "European Commission",
+     "law": "draft guidelines prohibiting AI systems from generating non-consensual intimate material and child sexual abuse material under the EU AI Act",
+     "status": "public consultation launched",
+     "where": "EU"
+    },
+    "quote": "The European Commission launched a public consultation on draft guidelines prohibiting AI systems from generating non-consensual intimate material and child sexual abuse material under the EU AI Act",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "European Union",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "EU",
+     "law": "EU AI Act ban",
+     "status": "new",
+     "where": "EU"
+    },
+    "quote": "nine of the 10 most popular nudification sites remain accessible in the EU despite a new EU AI Act ban",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "European Union",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
    }
   ],
   "ids": [
@@ -689,12 +725,13 @@
   "id": "L17476d67",
   "stage": "in force",
   "stage_status": "took effect",
-  "name": "EU AI Act (Regulation (EU) 2024/1689); defines general purpose AI models with systemic risk as those trained with more than 1025 FLOP",
+  "name": "EU AI Act (Regulation (EU) 2024/1689); defines general purpose AI models with systemic risk as those trained with more than 10²⁵ FLOP",
   "by": [
    "EU",
+   "European Commission",
    "European Union"
   ],
-  "reported": "2026-11-13"
+  "reported": "2026-12-04"
  },
  {
   "group": "US states and cities",
@@ -1518,6 +1555,76 @@
   "reported": "2026-11-12"
  },
  {
+  "group": "China",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "China",
+     "law": "export controls on advanced humanoid robots with military applications",
+     "status": "imposed, effective December 29",
+     "where": "China",
+     "date": "December 29"
+    },
+    "quote": "China imposed export controls on advanced humanoid robots with military applications, effective December 29.",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "China",
+    "place": "",
+    "date": "2025-12-29",
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": "2025-12-29",
+  "id": "L08847328",
+  "stage": "in force",
+  "stage_status": "imposed, effective December 29",
+  "name": "export controls on advanced humanoid robots with military applications",
+  "by": [
+   "China"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "White House SI Force",
+     "law": "deadline for frontier developers to hire external safety auditors",
+     "status": "set",
+     "where": "US",
+     "date": "December 31"
+    },
+    "quote": "The White House SI Force set a December 31 deadline for frontier developers to hire external safety auditors",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2025-12-31",
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": "2025-12-31",
+  "id": "L6646d5a4",
+  "stage": "as reported",
+  "stage_status": "set",
+  "name": "deadline for frontier developers to hire external safety auditors",
+  "by": [
+   "White House SI Force"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
   "group": "United Kingdom",
   "place": "",
   "reports": [
@@ -1796,6 +1903,41 @@
    {
     "args": {
      "by": "California",
+     "law": "chatbot law",
+     "status": "enacted",
+     "date": "2026"
+    },
+    "quote": "violation of California's chatbot law enacted this year",
+    "source": "nbcbayarea.com",
+    "title": "Mother sues Google, AI chatbot developer over alleged exploitation of daughter",
+    "link": "https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/",
+    "published": "2026-12-04T19:38:49+00:00",
+    "item": "b7bf22b21e8d",
+    "eid": "E9281dd94",
+    "group": "US states and cities",
+    "place": "California",
+    "date": "2026",
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": "2026",
+  "id": "Laefd1100",
+  "stage": "passed",
+  "stage_status": "enacted",
+  "name": "chatbot law",
+  "by": [
+   "California"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "California",
      "law": "California’s frontier AI law",
      "status": "on the books since January",
      "where": "California",
@@ -1914,6 +2056,41 @@
    "Gavin Newsom"
   ],
   "reported": "2026-11-10"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "White House SI Force",
+     "law": "minimum internal standards for controls around alignment",
+     "status": "set",
+     "where": "US",
+     "date": "January 31"
+    },
+    "quote": "The White House SI Force set a December 31 deadline for frontier developers to hire external safety auditors , and minimum internal standards for controls around alignment by January 31.",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2026-01-31",
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": "2026-01-31",
+  "id": "L0ff830f2",
+  "stage": "as reported",
+  "stage_status": "set",
+  "name": "minimum internal standards for controls around alignment",
+  "by": [
+   "White House SI Force"
+  ],
+  "reported": "2026-12-04"
  },
  {
   "group": "United States (federal)",
@@ -2459,6 +2636,24 @@
     "place": "",
     "date": null,
     "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "Lori Trahan",
+     "law": "FRONTIER Act",
+     "status": "revised",
+     "where": "US"
+    },
+    "quote": "Rep. Lori Trahan’s revised FRONTIER Act",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
    }
   ],
   "ids": [
@@ -2471,11 +2666,12 @@
   "name": "the FRONTIER Act",
   "by": [
    "Jay Obernolte",
+   "Lori Trahan",
    "Obernolte",
    "Rep. Jay Obernolte",
    "Trahan"
   ],
-  "reported": "2026-12-02"
+  "reported": "2026-12-04"
  },
  {
   "group": "United States (federal)",
@@ -3116,6 +3312,41 @@
    "New York City schools"
   ],
   "reported": "2026-12-03"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "California",
+     "law": "requires crisis protocols and notifications when a child shuts off safety settings in a chatbot",
+     "status": "signed",
+     "date": "2026-09"
+    },
+    "quote": "signed several laws for child online safety, including one that requires crisis protocols and notifications when a child shuts off safety settings in a chatbot",
+    "source": "kqed.org",
+    "title": "Families Suing OpenAI Over Deaths Take Their Fight to a San Francisco Courtroom",
+    "link": "https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom",
+    "published": "2026-12-01T12:00:00+00:00",
+    "item": "97764c879b43",
+    "eid": "E3b9b7c84",
+    "group": "US states and cities",
+    "place": "California",
+    "date": "2026-09",
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": "2026-09",
+  "id": "L718e8e41",
+  "stage": "passed",
+  "stage_status": "signed",
+  "name": "requires crisis protocols and notifications when a child shuts off safety settings in a chatbot",
+  "by": [
+   "California"
+  ],
+  "reported": "2026-12-01"
  },
  {
   "group": "US states and cities",
@@ -4533,6 +4764,24 @@
     "place": "New York",
     "date": null,
     "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "Kathy Hochul",
+     "law": "data center moratoriums",
+     "status": "faces decisions",
+     "where": "New York"
+    },
+    "quote": "New York Gov. Kathy Hochul faces decisions on data center moratoriums",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "as reported"
    }
   ],
   "ids": [],
@@ -4542,9 +4791,10 @@
   "stage_status": "in force",
   "name": "a one year moratorium on permits for large data center projects, until the state finalizes an environmental review process",
   "by": [
+   "Kathy Hochul",
    "New York"
   ],
-  "reported": "2026-10-31"
+  "reported": "2026-12-04"
  },
  {
   "group": "US states and cities",
@@ -5391,6 +5641,60 @@
     "place": "",
     "date": null,
     "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "Tim Scott",
+     "law": "AI OVERWATCH Act",
+     "status": "signed off on including in the NDAA",
+     "where": "US"
+    },
+    "quote": "Senate Banking Chair Tim Scott signed off on including the AI OVERWATCH Act , Chip Security Act and MATCH Act in the NDAA.",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "Scott Wiener",
+     "law": "federal legislation to limit compute used for advanced AI R&D and training",
+     "status": "announced",
+     "where": "US"
+    },
+    "quote": "Incoming Reps. Scott Wiener and Manny Rutinel announced federal legislation to limit compute used for advanced AI R&D and training.",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "U.S. Court of Appeals for the 10th Circuit",
+     "law": "amended its rules to add requirements for the use of AI",
+     "status": "final, effective January 1, 2027"
+    },
+    "quote": "the U.S. Court of Appeals for the 10th Circuit entered the fray and amended its rules to add requirements for the use of AI.",
+    "source": "Above the Law",
+    "title": "The 10th Circuit’s New AI Rules: Rules For Rules’ Sake?",
+    "link": "https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/",
+    "published": "2026-12-04T22:34:00+00:00",
+    "item": "135f5b96f751",
+    "eid": "E580c8b89",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "in force"
    }
   ],
   "ids": [
@@ -5407,16 +5711,19 @@
    "Congress",
    "Department of Commerce",
    "Scott Bessent",
+   "Scott Wiener",
+   "Tim Scott",
    "Trump Administration",
    "Trump administration",
    "U.S.",
    "U.S. Commerce Department",
+   "U.S. Court of Appeals for the 10th Circuit",
    "US",
    "US Department of Commerce",
    "United States",
    "Washington"
   ],
-  "reported": "2026-12-03"
+  "reported": "2026-12-04"
  },
  {
   "group": "United States (federal)",
@@ -8923,6 +9230,24 @@
     "place": "",
     "date": null,
     "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "Tim Scott",
+     "law": "Chip Security Act",
+     "status": "signed off on including in the NDAA",
+     "where": "US"
+    },
+    "quote": "Senate Banking Chair Tim Scott signed off on including the AI OVERWATCH Act , Chip Security Act and MATCH Act in the NDAA.",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
    }
   ],
   "ids": [
@@ -8930,13 +9255,14 @@
   ],
   "date": null,
   "id": "L5ec99bed",
-  "stage": "proposed",
-  "stage_status": "proposed; Cotton urges Congress to pass it",
+  "stage": "passed",
+  "stage_status": "signed off on including in the NDAA",
   "name": "the Chip Security Act",
   "by": [
+   "Tim Scott",
    "Tom Cotton"
   ],
-  "reported": "2026-11-23"
+  "reported": "2026-12-04"
  },
  {
   "group": "United States (federal)",
@@ -9896,6 +10222,24 @@
     "place": "",
     "date": null,
     "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "House",
+     "law": "the BAAJA permitting bill",
+     "status": "passed",
+     "where": "US"
+    },
+    "quote": "The House passed the BAAJA permitting bill 249-176",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
    }
   ],
   "ids": [
@@ -9904,13 +10248,14 @@
   "date": null,
   "id": "Lc03096c4",
   "stage": "passed",
-  "stage_status": "passed the Senate; now heads to the House of Representatives",
+  "stage_status": "passed",
   "name": "Bipartisan American Affordability and Jobs Act",
   "by": [
+   "House",
    "Senate",
    "the Senate"
   ],
-  "reported": "2026-11-22"
+  "reported": "2026-12-04"
  },
  {
   "group": "US states and cities",
@@ -10047,6 +10392,60 @@
    "Idaho"
   ],
   "reported": "2026-11-17"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "Gavin Newsom",
+     "law": "plan for AI guardrails",
+     "status": "released",
+     "where": "California",
+     "date": "November 18"
+    },
+    "quote": "on November 18, Governor Gavin Newsom released the strongest plan host Rob Wiblin has seen any government propose",
+    "source": "80,000 Hours",
+    "title": "California has a solid plan to stop rogue AI. It needs people to fight for it. | Rob Wiblin",
+    "link": "https://80000hours.org/podcast/episodes/california-state-ai-governance-plan/?utm_campaign=podcast__rob-wiblin&utm_source=80000+Hours+Podcast&utm_medium=podcast",
+    "published": "2026-12-04T15:31:34+00:00",
+    "item": "fdf57151c78f",
+    "group": "US states and cities",
+    "place": "California",
+    "date": "2026-11-18",
+    "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "Xavier Becerra",
+     "law": "plan for AI guardrails",
+     "status": "pledged to follow through in January",
+     "where": "California"
+    },
+    "quote": "Governor-elect Xavier Becerra has pledged to follow through in January.",
+    "source": "80,000 Hours",
+    "title": "California has a solid plan to stop rogue AI. It needs people to fight for it. | Rob Wiblin",
+    "link": "https://80000hours.org/podcast/episodes/california-state-ai-governance-plan/?utm_campaign=podcast__rob-wiblin&utm_source=80000+Hours+Podcast&utm_medium=podcast",
+    "published": "2026-12-04T15:31:34+00:00",
+    "item": "fdf57151c78f",
+    "group": "US states and cities",
+    "place": "California",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": "2026-11-18",
+  "id": "L1ac0f8d0",
+  "stage": "passed",
+  "stage_status": "released",
+  "name": "plan for AI guardrails",
+  "by": [
+   "Gavin Newsom",
+   "Xavier Becerra"
+  ],
+  "reported": "2026-12-04"
  },
  {
   "group": "US states and cities",
@@ -10369,6 +10768,42 @@
     "place": "",
     "date": null,
     "stage": "passed"
+   },
+   {
+    "args": {
+     "by": "Don Beyer",
+     "law": "the SAFE AI Act",
+     "status": "discussion draft",
+     "where": "US"
+    },
+    "quote": "a discussion draft of the SAFE AI Act from Reps. Don Beyer, Sara Jacobs and Celeste Maloy",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "Scott Wiener",
+     "law": "the SAFE AI Act",
+     "status": "said he’d co-sponsor",
+     "where": "US"
+    },
+    "quote": "Wiener also said he’d co-sponsor the SAFE AI Act",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
    }
   ],
   "ids": [
@@ -10380,9 +10815,10 @@
   "stage_status": "outline released",
   "name": "SAFE AI Act",
   "by": [
-   "Don Beyer"
+   "Don Beyer",
+   "Scott Wiener"
   ],
-  "reported": "2026-11-20"
+  "reported": "2026-12-04"
  },
  {
   "group": "United States (federal)",
@@ -10405,18 +10841,37 @@
     "place": "",
     "date": null,
     "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "Congress",
+     "law": "a bill speeding data-center construction",
+     "status": "passed",
+     "where": "US"
+    },
+    "quote": "Congress passed a bill speeding data-center construction",
+    "source": "Latent Space",
+    "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+    "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+    "published": "2026-12-05T02:53:58+00:00",
+    "item": "9b3b06ec4729",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
    }
   ],
   "ids": [],
   "date": null,
   "id": "L76868a31",
-  "stage": "proposed",
-  "stage_status": "advanced 70-27",
+  "stage": "passed",
+  "stage_status": "passed",
   "name": "bipartisan permitting reform bill speeding energy, mining and data center construction",
   "by": [
+   "Congress",
    "Senate"
   ],
-  "reported": "2026-11-20"
+  "reported": "2026-12-05"
  },
  {
   "group": "United States (federal)",
@@ -12033,6 +12488,40 @@
   "reported": "2026-12-02"
  },
  {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "California",
+     "law": "AI safety bill holding companies liable for harms caused by AI models",
+     "status": "vetoed"
+    },
+    "quote": "Newsom vetoed an AI safety bill that would have held companies liable for harms caused by AI models",
+    "source": "kqed.org",
+    "title": "Families Suing OpenAI Over Deaths Take Their Fight to a San Francisco Courtroom",
+    "link": "https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom",
+    "published": "2026-12-01T12:00:00+00:00",
+    "item": "97764c879b43",
+    "eid": "E92e8ca5e",
+    "group": "US states and cities",
+    "place": "California",
+    "date": null,
+    "stage": "stopped"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Le6ac0be6",
+  "stage": "stopped",
+  "stage_status": "vetoed",
+  "name": "AI safety bill holding companies liable for harms caused by AI models",
+  "by": [
+   "California"
+  ],
+  "reported": "2026-12-01"
+ },
+ {
   "group": "European Union",
   "place": "",
   "reports": [
@@ -12259,6 +12748,24 @@
     "place": "",
     "date": null,
     "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "China",
+     "law": "rules limiting emotional dependence on humanoid robots",
+     "status": "proposed",
+     "where": "China"
+    },
+    "quote": "China also proposed rules limiting emotional dependence on humanoid robots",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "China",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
    }
   ],
   "ids": [],
@@ -12268,9 +12775,10 @@
   "stage_status": "proposed",
   "name": "mandatory ethical standards for humanoid robots, including a 'one-click' switch to disable emotional features, restrictions on excessive emotional companionship, and requirements for explicit user consent before intimate interactions",
   "by": [
+   "China",
    "China's Ministry of Industry and Information Technology"
   ],
-  "reported": "2026-12-03"
+  "reported": "2026-12-04"
  },
  {
   "group": "United States (federal)",
@@ -12617,6 +13125,41 @@
   "reports": [
    {
     "args": {
+     "by": "US Congress",
+     "law": "sweeping AI laws, as requested by Bill Gates",
+     "status": "requested, not enacted",
+     "date": "2026-12-04"
+    },
+    "quote": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws",
+    "source": "OECD AI Incidents Monitor",
+    "title": "Bill Gates Warns US Congress of Imminent AI Risks to Jobs and Cybersecurity - OECD.AI",
+    "link": "https://oecd.ai/en/incidents/2026-12-04-72b3",
+    "published": "2026-12-04T00:00:00+00:00",
+    "item": "00926c38c0d9",
+    "eid": "Ed48b8745",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2026-12-04",
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": "2026-12-04",
+  "id": "Lf87d62d7",
+  "stage": "passed",
+  "stage_status": "requested, not enacted",
+  "name": "sweeping AI laws, as requested by Bill Gates",
+  "by": [
+   "US Congress"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
      "by": "Trump administration’s AI task force",
      "law": "nonbinding accord with frontier labs",
      "status": "nonbinding"
@@ -12712,6 +13255,417 @@
    "Commerce Department"
   ],
   "reported": "2026-12-04"
+ },
+ {
+  "group": "US states and cities",
+  "place": "Florida",
+  "reports": [
+   {
+    "args": {
+     "by": "Florida",
+     "law": "new ethical rules targeting agentic AI",
+     "status": "proposed"
+    },
+    "quote": "Florida proposes new ethical rules targeting agentic AI.",
+    "source": "Above the Law",
+    "title": "Morning Docket: 12.04.26",
+    "link": "https://abovethelaw.com/2026/12/morning-docket-12-04-26/",
+    "published": "2026-12-04T13:58:00+00:00",
+    "item": "e55c37ed823a",
+    "eid": "Ebf98afa5",
+    "group": "US states and cities",
+    "place": "Florida",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L926a5356",
+  "stage": "proposed",
+  "stage_status": "proposed",
+  "name": "new ethical rules targeting agentic AI",
+  "by": [
+   "Florida"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Adam Schiff",
+     "law": "MONITOR Act",
+     "status": "new bill",
+     "where": "US"
+    },
+    "quote": "Sen. Adam Schiff’s MONITOR Act",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [
+   "monitor act"
+  ],
+  "date": null,
+  "id": "L16d69234",
+  "stage": "as reported",
+  "stage_status": "new bill",
+  "name": "MONITOR Act",
+  "by": [
+   "Adam Schiff"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "NSA",
+     "law": "upgrade cryptography standards to “post-quantum” methods to protect national security systems",
+     "status": "urged",
+     "where": "US"
+    },
+    "quote": "The NSA urged “immediate” action to upgrade cryptography standards to “post-quantum” methods to protect national security systems",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L7a5051af",
+  "stage": "as reported",
+  "stage_status": "urged",
+  "name": "upgrade cryptography standards to “post-quantum” methods to protect national security systems",
+  "by": [
+   "NSA"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Office of the National Cyber Director",
+     "law": "joint statement",
+     "status": "accompanied",
+     "where": "US"
+    },
+    "quote": "It was accompanied by a separate joint statement with the Office of the National Cyber Director and CISA",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lece27870",
+  "stage": "as reported",
+  "stage_status": "accompanied",
+  "name": "joint statement",
+  "by": [
+   "Office of the National Cyber Director"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "FDIC",
+     "law": "RFI on reforming its IT examination program to better address AI agent threats and cybersecurity risks",
+     "status": "issued",
+     "where": "US"
+    },
+    "quote": "The FDIC issued an RFI on reforming its IT examination program to better address AI agent threats and cybersecurity risks.",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lac1b3dac",
+  "stage": "passed",
+  "stage_status": "issued",
+  "name": "RFI on reforming its IT examination program to better address AI agent threats and cybersecurity risks",
+  "by": [
+   "FDIC"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Elissa Slotkin",
+     "law": "Joint Select Committee on AI",
+     "status": "forcing a vote",
+     "where": "US"
+    },
+    "quote": "Sen. Elissa Slotkin is forcing a vote on a Joint Select Committee on AI next week.",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Le7135d1a",
+  "stage": "as reported",
+  "stage_status": "forcing a vote",
+  "name": "Joint Select Committee on AI",
+  "by": [
+   "Elissa Slotkin"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Tim Scott",
+     "law": "MATCH Act",
+     "status": "signed off on including in the NDAA",
+     "where": "US"
+    },
+    "quote": "Senate Banking Chair Tim Scott signed off on including the AI OVERWATCH Act , Chip Security Act and MATCH Act in the NDAA.",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [
+   "match act"
+  ],
+  "date": null,
+  "id": "Lcedc36a8",
+  "stage": "passed",
+  "stage_status": "signed off on including in the NDAA",
+  "name": "MATCH Act",
+  "by": [
+   "Tim Scott"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "Gavin Newsom",
+     "law": "an executive order to speed up AI safety policy implementation",
+     "status": "announced",
+     "where": "California"
+    },
+    "quote": "California Gov. Gavin Newsom announced an executive order to speed up AI safety policy implementation",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "US states and cities",
+    "place": "California",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L3c4d3774",
+  "stage": "passed",
+  "stage_status": "announced",
+  "name": "an executive order to speed up AI safety policy implementation",
+  "by": [
+   "Gavin Newsom"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "US states and cities",
+  "place": "New York",
+  "reports": [
+   {
+    "args": {
+     "by": "Kathy Hochul",
+     "law": "AI oversight legislation",
+     "status": "faces decisions",
+     "where": "New York"
+    },
+    "quote": "New York Gov. Kathy Hochul faces decisions on data center moratoriums , AI oversight legislation",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lf2ab13ef",
+  "stage": "as reported",
+  "stage_status": "faces decisions",
+  "name": "AI oversight legislation",
+  "by": [
+   "Kathy Hochul"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United Kingdom",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Andy Burnham",
+     "law": "“Manchester Compact” on AI safety",
+     "status": "vowing to pursue",
+     "where": "UK"
+    },
+    "quote": "UK Prime Minister Andy Burnham warned of an AI “tipping point” after an AI-enabled cyber attack on the UK welfare system, vowing to pursue a “Manchester Compact” on AI safety",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "United Kingdom",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L0960b6ef",
+  "stage": "as reported",
+  "stage_status": "vowing to pursue",
+  "name": "“Manchester Compact” on AI safety",
+  "by": [
+   "Andy Burnham"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "European Union",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "EU regulators",
+     "law": "order to address AI-generated scam ads on Facebook and Instagram",
+     "status": "ordered",
+     "where": "EU"
+    },
+    "quote": "EU regulators ordered Meta to address AI-generated scam ads on Facebook and Instagram",
+    "source": "Transformer",
+    "title": "The strongest AI bills yet",
+    "link": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+    "published": "2026-12-04T15:02:14+00:00",
+    "item": "664dfc8fb8ad",
+    "group": "European Union",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L60b8068d",
+  "stage": "passed",
+  "stage_status": "ordered",
+  "name": "order to address AI-generated scam ads on Facebook and Instagram",
+  "by": [
+   "EU regulators"
+  ],
+  "reported": "2026-12-04"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "Sanders",
+     "law": "an AI pause",
+     "status": "called for"
+    },
+    "quote": "Sanders called for an AI pause",
+    "source": "Latent Space",
+    "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+    "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+    "published": "2026-12-05T02:53:58+00:00",
+    "item": "9b3b06ec4729",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L2733c021",
+  "stage": "proposed",
+  "stage_status": "called for",
+  "name": "an AI pause",
+  "by": [
+   "Sanders"
+  ],
+  "reported": "2026-12-05"
  },
  {
   "group": "US states and cities",
