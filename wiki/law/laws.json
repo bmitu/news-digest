@@ -5695,6 +5695,24 @@
     "place": "",
     "date": null,
     "stage": "in force"
+   },
+   {
+    "args": {
+     "by": "Congress",
+     "law": "AI Overwatch Act: would allow Congress to block advanced AI chip exports to U.S. foreign adversaries",
+     "status": "introduced; included in NDAA manager's amendments, NDAA still needs to pass by end of year"
+    },
+    "quote": "The others including AI Overwatch Act, which would bolster congressional oversight over certain chip sales",
+    "source": "Politico EU tech",
+    "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says",
+    "link": "https://www.politico.eu/article/bill-clamping-down-on-chipmaking-equipment-could-slip-to-next-year-senator-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "published": "2026-12-06T18:09:23+00:00",
+    "item": "81f4c1e97437",
+    "eid": "E93015f5b",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
    }
   ],
   "ids": [
@@ -5723,7 +5741,7 @@
    "United States",
    "Washington"
   ],
-  "reported": "2026-12-04"
+  "reported": "2026-12-06"
  },
  {
   "group": "United States (federal)",
@@ -7465,6 +7483,24 @@
     "place": "New York",
     "date": null,
     "stage": "in force"
+   },
+   {
+    "args": {
+     "by": "New York",
+     "law": "5-year ban on AI chatbot toys",
+     "status": "ban"
+    },
+    "quote": "New York's 5-year ban on AI chatbot toys that were talking to toddlers about subjects like genocide and gang rape",
+    "source": "Techdirt",
+    "title": "Funniest/Most Insightful Comments Of The Week At Techdirt",
+    "link": "https://www.techdirt.com/2026/12/06/funniest-most-insightful-comments-of-the-week-at-techdirt-237/",
+    "published": "2026-12-06T20:30:00+00:00",
+    "item": "d95833ebaf2f",
+    "eid": "E990f96a2",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "as reported"
    }
   ],
   "ids": [],
@@ -7477,7 +7513,7 @@
    "Kathy Hochul",
    "New York"
   ],
-  "reported": "2026-11-25"
+  "reported": "2026-12-06"
  },
  {
   "group": "United States (federal)",
@@ -13635,6 +13671,40 @@
   "reported": "2026-12-04"
  },
  {
+  "group": "China",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "China",
+     "law": "regulations to prevent excessive emotional attachment to robots",
+     "status": "proposed"
+    },
+    "quote": "China proposes regulations to prevent excessive emotional attachment to robots",
+    "source": "OECD AI Incidents Monitor",
+    "title": "AI Hazards: Humanoid Robots in Industry, Emotional Regulation, and Military Deployment - OECD.AI",
+    "link": "https://oecd.ai/en/incidents/2026-12-05-a50d",
+    "published": "2026-12-05T00:00:00+00:00",
+    "item": "29c664f7a390",
+    "eid": "E141ec0ac",
+    "group": "China",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L30206cd5",
+  "stage": "proposed",
+  "stage_status": "proposed",
+  "name": "regulations to prevent excessive emotional attachment to robots",
+  "by": [
+   "China"
+  ],
+  "reported": "2026-12-05"
+ },
+ {
   "group": "United States (federal)",
   "place": "",
   "reports": [
@@ -13666,6 +13736,109 @@
    "Sanders"
   ],
   "reported": "2026-12-05"
+ },
+ {
+  "group": "Other countries",
+  "place": "Brazil",
+  "reports": [
+   {
+    "args": {
+     "by": "Anvisa",
+     "law": "dietary supplements cannot be advertised as cures for disease",
+     "status": "in force",
+     "where": "Brazil"
+    },
+    "quote": "Dietary supplements cannot legally be advertised as cures for disease.",
+    "source": "latinamericanpost.com",
+    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "published": "2026-12-05T21:20:56+00:00",
+    "item": "74b5290875c3",
+    "group": "Other countries",
+    "place": "Brazil",
+    "date": null,
+    "stage": "in force"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Lce576663",
+  "stage": "in force",
+  "stage_status": "in force",
+  "name": "dietary supplements cannot be advertised as cures for disease",
+  "by": [
+   "Anvisa"
+  ],
+  "reported": "2026-12-05"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "US National Security Agency",
+     "law": "restrictions on AI-powered cryptography research",
+     "status": "under consideration",
+     "date": "2026-12-06"
+    },
+    "quote": "US NSA weighs sweeping restrictions on AI-powered cryptography research",
+    "source": "OECD AI Incidents Monitor",
+    "title": "AI Models from OpenAI and Anthropic Reveal Encryption Vulnerabilities, Prompting US Security Review - OECD.AI",
+    "link": "https://oecd.ai/en/incidents/2026-12-05-a28e",
+    "published": "2026-12-05T00:00:00+00:00",
+    "item": "abd231ec57e0",
+    "eid": "E06080041",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2026-12-06",
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": "2026-12-06",
+  "id": "Le78110c6",
+  "stage": "proposed",
+  "stage_status": "under consideration",
+  "name": "restrictions on AI-powered cryptography research",
+  "by": [
+   "US National Security Agency"
+  ],
+  "reported": "2026-12-05"
+ },
+ {
+  "group": "United Kingdom",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "UK government",
+     "law": "Advanced Market Commitment to buy AI chip hardware from Fractile, Lumai and Olix",
+     "status": "announced"
+    },
+    "quote": "The contracts form part of an Advanced Market Commitment, a first-of-its-kind agreement that will see the government commit to buying hardware early",
+    "source": "Data Center Dynamics",
+    "title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+    "link": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/",
+    "published": "2026-12-07T11:39:12+00:00",
+    "item": "18952b04674a",
+    "eid": "Ea56b2cc7",
+    "group": "United Kingdom",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L056cbac4",
+  "stage": "passed",
+  "stage_status": "announced",
+  "name": "Advanced Market Commitment to buy AI chip hardware from Fractile, Lumai and Olix",
+  "by": [
+   "UK government"
+  ],
+  "reported": "2026-12-07"
  },
  {
   "group": "US states and cities",
