@@ -114,6 +114,25 @@
     "place": "",
     "date": "2027-12",
     "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "European Commission",
+     "law": "ban on AI systems that generate non-consensual sexually explicit and intimate content",
+     "status": "applies",
+     "date": "2026-12"
+    },
+    "quote": "from 2 December 2026, the AI Act applies to AI systems that generate non-consensual sexually explicit and intimate content",
+    "source": "EU AI Act Newsletter",
+    "title": "The EU AI Act Newsletter #116: Nudification Ban Takes Effect",
+    "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification",
+    "published": "2026-12-08T07:53:10+00:00",
+    "item": "cd8707f4a16d",
+    "eid": "E81e3d1e3",
+    "group": "European Union",
+    "place": "",
+    "date": "2026-12",
+    "stage": "in force"
    }
   ],
   "ids": [
@@ -121,15 +140,15 @@
   ],
   "date": "2027-12",
   "id": "Lc5384982",
-  "stage": "proposed",
-  "stage_status": "first proposal tabled April 2021, talks closed in 2024",
+  "stage": "in force",
+  "stage_status": "applies",
   "name": "AI Act",
   "by": [
    "AI Office",
    "European Commission",
    "European Union"
   ],
-  "reported": "2026-12-02"
+  "reported": "2026-12-08"
  },
  {
   "group": "United States (federal)",
@@ -3297,6 +3316,24 @@
     "place": "New York (New York City)",
     "date": null,
     "stage": "in force"
+   },
+   {
+    "args": {
+     "by": "New York City schools",
+     "law": "ban on student-facing generative AI, including chatbots in elementary and middle school, and restricted AI in high school",
+     "status": "in force for this school year",
+     "where": "New York City"
+    },
+    "quote": "New York City schools banned student-facing generative AI, including chatbots in elementary and middle school and restricted AI in high school",
+    "source": "thecityreporter.nyc",
+    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "published": "2026-12-07T18:47:02+00:00",
+    "item": "2c8328f0f0ee",
+    "group": "US states and cities",
+    "place": "New York (New York City)",
+    "date": null,
+    "stage": "in force"
    }
   ],
   "ids": [],
@@ -3304,14 +3341,14 @@
   "id": "L8f770c0e",
   "stage": "stopped",
   "stage_status": "paused",
-  "name": "banned student-facing generative AI, including chatbots in elementary and middle school and restricted AI in high school",
+  "name": "ban on student-facing generative AI, including chatbots in elementary and middle school, and restricted AI in high school",
   "by": [
    "New York City Public Schools",
    "New York City officials",
    "New York City public schools",
    "New York City schools"
   ],
-  "reported": "2026-12-03"
+  "reported": "2026-12-07"
  },
  {
   "group": "US states and cities",
@@ -3347,6 +3384,41 @@
    "California"
   ],
   "reported": "2026-12-01"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California (Los Angeles)",
+  "reports": [
+   {
+    "args": {
+     "by": "Los Angeles Unified School District",
+     "law": "one-year moratorium on student use of generative AI",
+     "status": "enacted",
+     "date": "2026-09"
+    },
+    "quote": "The move follows LAUSD’s one-year moratorium on student use of generative AI, enacted in September.",
+    "source": "The 74",
+    "title": "As Google Ties Search to AI, Districts Search for Ways to Escape",
+    "link": "https://www.the74million.org/article/as-google-ties-search-to-ai-districts-search-for-ways-to-escape/",
+    "published": "2026-12-08T11:30:00+00:00",
+    "item": "94150374508d",
+    "eid": "Ec0e0d7fd",
+    "group": "US states and cities",
+    "place": "California (Los Angeles)",
+    "date": "2026-09",
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": "2026-09",
+  "id": "L5a9318c1",
+  "stage": "passed",
+  "stage_status": "enacted",
+  "name": "one-year moratorium on student use of generative AI",
+  "by": [
+   "Los Angeles Unified School District"
+  ],
+  "reported": "2026-12-08"
  },
  {
   "group": "US states and cities",
@@ -7501,6 +7573,24 @@
     "place": "New York",
     "date": null,
     "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "New York",
+     "law": "five-year ban on the production, sale, and distribution of AI chatbot toys for children",
+     "status": "signed"
+    },
+    "quote": "A recently signed New York law establishing a five-year moratorium on the manufacturing, distribution, and sale of AI chatbot toys is scheduled to take effect in February 2027.",
+    "source": "wgrz.com",
+    "title": "NY Attorney General warns of dangerous toy risks during holiday shopping season",
+    "link": "https://www.wgrz.com/article/money/consumer/new-york-attorney-general-warns-of-dangerous-toy-risks-during-holiday-shopping-season/71-282a4747-183d-4546-93f0-23041b4916e2",
+    "published": "2026-12-08T12:10:00+00:00",
+    "item": "434da33965df",
+    "eid": "E142c3c01",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "passed"
    }
   ],
   "ids": [],
@@ -7513,7 +7603,7 @@
    "Kathy Hochul",
    "New York"
   ],
-  "reported": "2026-12-06"
+  "reported": "2026-12-08"
  },
  {
   "group": "United States (federal)",
@@ -10686,6 +10776,40 @@
   "reports": [
    {
     "args": {
+     "by": "BIS",
+     "law": "BIS November 19 rule replacing the AI Diffusion Rule's country caps",
+     "status": "replaces the AI Diffusion Rule's country caps",
+     "date": "November 19"
+    },
+    "quote": "BIS November 19 rule : The rule replaces the AI Diffusion Rule's country caps",
+    "source": "Latent Space",
+    "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+    "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+    "published": "2026-12-08T04:26:52+00:00",
+    "item": "59148550c22d",
+    "group": "United States (federal)",
+    "place": "",
+    "date": "2026-11-19",
+    "stage": "as reported"
+   }
+  ],
+  "ids": [],
+  "date": "2026-11-19",
+  "id": "L1168bef1",
+  "stage": "as reported",
+  "stage_status": "replaces the AI Diffusion Rule's country caps",
+  "name": "BIS November 19 rule replacing the AI Diffusion Rule's country caps",
+  "by": [
+   "BIS"
+  ],
+  "reported": "2026-12-08"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
      "by": "Senate",
      "law": "legislation requiring publicly traded companies to disclose more information about AI",
      "status": "introduced",
@@ -13142,18 +13266,36 @@
     "place": "New York (New York City)",
     "date": null,
     "stage": "as reported"
+   },
+   {
+    "args": {
+     "by": "New York City schools",
+     "law": "requirement that all students in grades 9-12 complete two 45-minute AI literacy modules every year",
+     "status": "required, but the course has yet to be rolled out",
+     "where": "New York City"
+    },
+    "quote": "The city is requiring all students in grades 9-12 to complete two 45-minute AI literacy modules every year",
+    "source": "thecityreporter.nyc",
+    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "published": "2026-12-07T18:47:02+00:00",
+    "item": "2c8328f0f0ee",
+    "group": "US states and cities",
+    "place": "New York (New York City)",
+    "date": null,
+    "stage": "proposed"
    }
   ],
   "ids": [],
   "date": null,
   "id": "L26bae6f4",
-  "stage": "as reported",
-  "stage_status": "required",
-  "name": "requires all students in grades 9-12 to complete two 45-minute AI literacy modules every year",
+  "stage": "proposed",
+  "stage_status": "required, but the course has yet to be rolled out",
+  "name": "requirement that all students in grades 9-12 complete two 45-minute AI literacy modules every year",
   "by": [
    "New York City schools"
   ],
-  "reported": "2026-12-03"
+  "reported": "2026-12-07"
  },
  {
   "group": "United States (federal)",
@@ -13793,18 +13935,56 @@
     "place": "",
     "date": "2026-12-06",
     "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "NSA",
+     "law": "restrictions on AI-powered cryptography work",
+     "status": "weighing",
+     "where": "US"
+    },
+    "quote": "US NSA weighing restrictions on AI-powered cryptography work",
+    "source": "AI Explained",
+    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+    "link": "https://www.youtube.com/watch?v=S402tNrNeg4",
+    "published": "2026-12-07T15:40:40+00:00",
+    "item": "0deced105bc8",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   },
+   {
+    "args": {
+     "by": "Trump administration",
+     "law": "request that the labs pause work on cryptography-breaking AI research",
+     "status": "asked the labs to pause",
+     "where": "US"
+    },
+    "quote": "The Trump administration asked the labs to pause work on this front.",
+    "source": "Zvi",
+    "title": "AI Research Into Cryptography Is Paused",
+    "link": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
+    "published": "2026-12-07T22:03:20+00:00",
+    "item": "4eebb9283d71",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "as reported"
    }
   ],
   "ids": [],
   "date": "2026-12-06",
   "id": "Le78110c6",
   "stage": "proposed",
-  "stage_status": "under consideration",
-  "name": "restrictions on AI-powered cryptography research",
+  "stage_status": "weighing",
+  "name": "request that the labs pause work on cryptography-breaking AI research",
   "by": [
+   "NSA",
+   "Trump administration",
    "US National Security Agency"
   ],
-  "reported": "2026-12-05"
+  "reported": "2026-12-07"
  },
  {
   "group": "United Kingdom",
@@ -13839,6 +14019,286 @@
    "UK government"
   ],
   "reported": "2026-12-07"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "NSA",
+     "law": "pausing of frontier models at the NSA's discretion",
+     "status": "being paused at the discretion of the NSA",
+     "where": "US"
+    },
+    "quote": "Frontier models are now being paused at the discretion of the NSA",
+    "source": "AI Explained",
+    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+    "link": "https://www.youtube.com/watch?v=S402tNrNeg4",
+    "published": "2026-12-07T15:40:40+00:00",
+    "item": "0deced105bc8",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "stopped"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Ld6874936",
+  "stage": "stopped",
+  "stage_status": "being paused at the discretion of the NSA",
+  "name": "pausing of frontier models at the NSA's discretion",
+  "by": [
+   "NSA"
+  ],
+  "reported": "2026-12-07"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "U.S. National Security Agency",
+     "law": "requiring security clearances for sensitive cryptographic research at AI companies",
+     "status": "under consideration"
+    },
+    "quote": "The U.S. National Security Agency is considering requiring security clearances for sensitive cryptographic research at AI companies",
+    "source": "Politico EU tech",
+    "title": "US encryption push unnerves Europe’s cybersecurity apparatus",
+    "link": "https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "published": "2026-12-07T19:15:06+00:00",
+    "item": "f5e80f114d5d",
+    "eid": "E781e32e8",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Le67a4dcc",
+  "stage": "proposed",
+  "stage_status": "under consideration",
+  "name": "requiring security clearances for sensitive cryptographic research at AI companies",
+  "by": [
+   "U.S. National Security Agency"
+  ],
+  "reported": "2026-12-07"
+ },
+ {
+  "group": "US states and cities",
+  "place": "New York",
+  "reports": [
+   {
+    "args": {
+     "by": "New York",
+     "law": "requires agencies to develop a public policy for AI used in investigations",
+     "status": "bill"
+    },
+    "quote": "New York's A 9253/S 10425, which requires agencies to develop a public policy for AI used in investigations",
+    "source": "MultiState AI",
+    "title": "States Weigh Guardrails for AI in Law Enforcement",
+    "link": "https://www.multistate.ai/updates/vol-118-ai-law-enforcement-legislation",
+    "published": "2026-12-07T19:20:13+00:00",
+    "item": "df5431bbf923",
+    "eid": "E9bdf510d",
+    "group": "US states and cities",
+    "place": "New York",
+    "date": null,
+    "stage": "as reported"
+   }
+  ],
+  "ids": [
+   "s 10425"
+  ],
+  "date": null,
+  "id": "Le2729ba1",
+  "stage": "as reported",
+  "stage_status": "bill",
+  "name": "requires agencies to develop a public policy for AI used in investigations",
+  "by": [
+   "New York"
+  ],
+  "reported": "2026-12-07"
+ },
+ {
+  "group": "US states and cities",
+  "place": "New Jersey",
+  "reports": [
+   {
+    "args": {
+     "by": "New Jersey",
+     "law": "would require officers to review AI-generated reports before issuance",
+     "status": "proposed"
+    },
+    "quote": "New Jersey's S 4959, which would require officers to review AI-generated reports before issuance",
+    "source": "MultiState AI",
+    "title": "States Weigh Guardrails for AI in Law Enforcement",
+    "link": "https://www.multistate.ai/updates/vol-118-ai-law-enforcement-legislation",
+    "published": "2026-12-07T19:20:13+00:00",
+    "item": "df5431bbf923",
+    "eid": "Eda531bf4",
+    "group": "US states and cities",
+    "place": "New Jersey",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [
+   "s 4959"
+  ],
+  "date": null,
+  "id": "L46002350",
+  "stage": "proposed",
+  "stage_status": "proposed",
+  "name": "would require officers to review AI-generated reports before issuance",
+  "by": [
+   "New Jersey"
+  ],
+  "reported": "2026-12-07"
+ },
+ {
+  "group": "US states and cities",
+  "place": "Virginia",
+  "reports": [
+   {
+    "args": {
+     "by": "Virginia",
+     "law": "requires humans to make key criminal justice decisions, mandates disclosure of AI use in reports, and allows lawsuits against agencies that violate the law's requirements",
+     "status": "proposed"
+    },
+    "quote": "Virginia's HB 1294 would have gone further, requiring humans to make key criminal justice decisions, mandating disclosure of AI use in reports, and allowing lawsuits against agencies that violate the law's requirements",
+    "source": "MultiState AI",
+    "title": "States Weigh Guardrails for AI in Law Enforcement",
+    "link": "https://www.multistate.ai/updates/vol-118-ai-law-enforcement-legislation",
+    "published": "2026-12-07T19:20:13+00:00",
+    "item": "df5431bbf923",
+    "eid": "E127bd708",
+    "group": "US states and cities",
+    "place": "Virginia",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [
+   "hb 1294"
+  ],
+  "date": null,
+  "id": "Lb648b2ee",
+  "stage": "proposed",
+  "stage_status": "proposed",
+  "name": "requires humans to make key criminal justice decisions, mandates disclosure of AI use in reports, and allows lawsuits against agencies that violate the law's requirements",
+  "by": [
+   "Virginia"
+  ],
+  "reported": "2026-12-07"
+ },
+ {
+  "group": "US states and cities",
+  "place": "Virginia",
+  "reports": [
+   {
+    "args": {
+     "by": "Virginia",
+     "law": "requires police to retain initial generative AI drafts and AI systems to maintain audit trails",
+     "status": "proposed"
+    },
+    "quote": "would also require police to retain initial generative AI drafts and AI systems to maintain audit trails",
+    "source": "MultiState AI",
+    "title": "States Weigh Guardrails for AI in Law Enforcement",
+    "link": "https://www.multistate.ai/updates/vol-118-ai-law-enforcement-legislation",
+    "published": "2026-12-07T19:20:13+00:00",
+    "item": "df5431bbf923",
+    "eid": "Ef0230dfd",
+    "group": "US states and cities",
+    "place": "Virginia",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "L3add55f0",
+  "stage": "proposed",
+  "stage_status": "proposed",
+  "name": "requires police to retain initial generative AI drafts and AI systems to maintain audit trails",
+  "by": [
+   "Virginia"
+  ],
+  "reported": "2026-12-07"
+ },
+ {
+  "group": "United States (federal)",
+  "place": "",
+  "reports": [
+   {
+    "args": {
+     "by": "NSA",
+     "law": "specific guidelines for companies on the cryptography risks from AI",
+     "status": "released",
+     "where": "US"
+    },
+    "quote": "All this prompted the NSA to issue its public warning quicker than even the companies anticipated and then release specific guidelines for companies.",
+    "source": "Zvi",
+    "title": "AI Research Into Cryptography Is Paused",
+    "link": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
+    "published": "2026-12-07T22:03:20+00:00",
+    "item": "4eebb9283d71",
+    "group": "United States (federal)",
+    "place": "",
+    "date": null,
+    "stage": "passed"
+   }
+  ],
+  "ids": [],
+  "date": null,
+  "id": "Le0a9856e",
+  "stage": "passed",
+  "stage_status": "released",
+  "name": "specific guidelines for companies on the cryptography risks from AI",
+  "by": [
+   "NSA"
+  ],
+  "reported": "2026-12-07"
+ },
+ {
+  "group": "US states and cities",
+  "place": "California",
+  "reports": [
+   {
+    "args": {
+     "by": "California",
+     "law": "the Keep Human Control of AI Act",
+     "status": "advancing",
+     "where": "California"
+    },
+    "quote": "The Keep Human Control of AI Act is also advancing",
+    "source": "Latent Space",
+    "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+    "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+    "published": "2026-12-08T04:26:52+00:00",
+    "item": "59148550c22d",
+    "group": "US states and cities",
+    "place": "California",
+    "date": null,
+    "stage": "proposed"
+   }
+  ],
+  "ids": [
+   "ai act"
+  ],
+  "date": null,
+  "id": "Lc7beb474",
+  "stage": "proposed",
+  "stage_status": "advancing",
+  "name": "the Keep Human Control of AI Act",
+  "by": [
+   "California"
+  ],
+  "reported": "2026-12-08"
  },
  {
   "group": "US states and cities",
