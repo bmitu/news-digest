@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>AI and freelance/online hiring</title><style>
+details.record>summary{cursor:pointer}details.record>summary h2{display:inline}
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#6b6a65;--card:#fff;--line:#e6e3dc;--accent:#2f5d8a;
+--ok:#2e7d4f;--mid:#9a6b00;--bad:#b3261e;--chip:#f1eee7}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#ecebe6;--muted:#a3a19a;
+--card:#1f1f1d;--line:#34332f;--accent:#8db8e3;--ok:#6fcf97;--mid:#e0b44c;--bad:#f28b82;--chip:#2a2926}}
+:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a3a19a;--card:#1f1f1d;--line:#34332f;--accent:#8db8e3;
+--ok:#6fcf97;--mid:#e0b44c;--bad:#f28b82;--chip:#2a2926}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+.scan{font-size:13.5px;font-weight:600;margin:2px 0 6px}.scan.stale{color:var(--bad)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+.meta{color:var(--muted);font-size:12.5px}.t{font-weight:600}
+.one{margin:4px 0}.badge{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:99px;
+border:1px solid currentColor;margin-left:6px;white-space:nowrap}
+.ok{color:var(--ok)}.mid{color:var(--mid)}.bad{color:var(--bad)}
+details>summary{cursor:pointer;color:var(--muted);font-size:13px}
+ul{margin:6px 0 2px;padding-left:20px}.note{font-size:13px;color:var(--muted);margin-top:4px}
+details.src{border-top:1px solid var(--line);padding:6px 0}
+details.src>summary{font-size:16px;color:var(--fg);font-weight:600;padding:6px 0}
+.count{color:var(--muted);font-weight:400;font-size:13px}
+.story{border-left:3px solid var(--accent)}
+.story ul{list-style:none;padding-left:0}.story li{margin:6px 0}
+.who{font-weight:600;font-size:13px}.role{font-size:11.5px;color:var(--muted);border:1px solid var(--line);
+border-radius:99px;padding:0 6px;margin-left:4px}.role.own{color:var(--ok);border-color:currentColor}
+.plain{list-style:none;padding-left:0}.plain li{margin:4px 0}
+details.takes{margin-top:6px;border-top:1px dashed var(--line);padding-top:6px}
+.takes li{font-size:13.5px}.takes q{font-style:italic}
+.pol{display:inline-block;min-width:18px;text-align:center;font-weight:700;margin-right:4px}
+.card .sum{margin:6px 0 4px;font-size:15px}.card .sum p{margin:0 0 8px;line-height:1.55}.more{font-size:13px;font-weight:600}
+.toc{margin:4px 0 16px;padding-left:24px}.toc li{margin:3px 0}.story[id]{scroll-margin-top:64px}
+.lede .fh{font-size:21px;font-weight:700;margin:30px 0 4px}.lede .fh:first-child{margin-top:8px}
+.lede .fh .count{font-size:14px;font-weight:400;color:var(--muted)}
+.lede .lh{font-size:18px;font-weight:700;line-height:1.3;margin:28px 0 6px;padding-left:10px;border-left:4px solid var(--accent)}
+.lede .lh:first-child{margin-top:12px}.lede .lh.also{color:var(--muted);border-left-color:var(--line)}
+.lede .ls{margin:0 0 4px 14px;font-size:15px;line-height:1.55}.lede .toc{margin:0 0 4px 14px}
+.summary p{margin:0 0 10px;font-size:16px;line-height:1.6}sup a{font-size:11px;padding:0 1px}
+.fn{font-size:13px;color:var(--muted)}.fn li{margin:4px 0}.fn q{font-style:italic;color:var(--fg)}
+.inf{font-size:11px;color:var(--mid);margin-left:2px}.crumb{font-size:13px;margin-bottom:12px}
+details.rq{border-top:1px solid var(--line);padding:8px 0}details.rq>summary{font-size:15px;color:var(--fg);font-weight:600}
+details.rq p{margin:8px 0;line-height:1.55}
+.record h3{font-size:15px;margin:14px 0 2px}.record h3:first-child{margin-top:2px}.record li{margin:6px 0}
+nav{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:1}
+nav input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font-size:14px}
+.jump{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:14px;margin-bottom:8px}
+.jump a{text-decoration:none}.jump .n{color:var(--muted);font-size:12px;margin-left:3px}.jump .bar{width:1px;height:16px;background:var(--line)}
+.jump details{position:relative}.jump summary{cursor:pointer;color:var(--accent);list-style:none}.jump summary::-webkit-details-marker{display:none}
+.jump details>div{position:absolute;top:22px;left:0;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:8px;
+padding:6px 0;min-width:180px;box-shadow:0 4px 14px rgba(0,0,0,.12)}.jump details>div a{display:block;padding:5px 12px}
+h2[id],details[id]{scroll-margin-top:100px}details#arguments>summary .n{color:var(--muted);font-size:14px;margin-left:6px}
+
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}td,th{border-bottom:1px solid var(--line);
+padding:5px 6px;text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600}.num{white-space:nowrap}
+.wrap{overflow-x:auto}ul.plain ul{margin:2px 0 8px}details{margin:6px 0}details>summary{cursor:pointer}
+h3{font-size:15px;margin:16px 0 2px}</style></head><body><main>
+<div class="crumb"><a href="../digest.html">← AI news digest</a> · <a href="index.html">All debates</a></div><h1>AI and freelance/online hiring</h1><div class="one">“Generative AI is harming freelancers&#x27; and newcomers&#x27; employment, wages and hiring outcomes in online labor markets”</div><div class="sub">6 people · 4 agree · 2 disagree · 1 no clear side · 9 views · 2021-07-01 to 2026-08-24</div><div class="note">Who stands where on the statement above, from their own words. A person's side is shown only where two separate readings of the quote agree; otherwise they are under "Side unclear". This page does not say who is right.</div><h2>Agree <span class="count">4 people</span></h2><ul class="plain"><li><span class="pol ok">✓</span><span class="who">Xiang Hui, Oren Reshef (Washington University in St Louis), Luofeng Zhou (NYU). Organization Science 35(6), 2024</span><ul><li><q>We find that freelancers in highly affected occupations suffer from the introduction of generative AI, experiencing reductions in both employment and earnings.</q> <span class="meta">evaluation · 2023-07-31 · <a href="https://pubsonline.informs.org/doi/10.1287/orsc.2023.18441" target="_blank">The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market (Hui, Reshef, Zhou)</a></span></li><li><q>Exploring the heterogeneity by freelancers&#x27; employment history, we do not find evidence that high-quality service, measured by their past performance and employment, moderates the adverse effects on employment.</q> <span class="meta">evaluation · 2023-07-31 · <a href="https://pubsonline.informs.org/doi/10.1287/orsc.2023.18441" target="_blank">The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market (Hui, Reshef, Zhou)</a></span></li></ul></li><li><span class="pol ok">✓</span><span class="who">Xiang Hui, Oren Reshef (WashU Olin), Luofeng Zhou (NYU Stern); Organization Science (Nov 2024)</span><ul><li><q>We find that freelancers in highly affected occupations suffer from the introduction of generative AI, experiencing reductions in both employment and earnings.</q> <span class="meta">evaluation · 2023-07-31 · <a href="https://doi.org/10.1287/orsc.2023.18441" target="_blank">Hui, Reshef &amp; Zhou, &quot;The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market&quot;</a></span></li><li><q>In fact, we find suggestive evidence that top freelancers are disproportionately affected by AI.</q> <span class="meta">evaluation · hedged · 2023-07-31 · <a href="https://doi.org/10.1287/orsc.2023.18441" target="_blank">Hui, Reshef &amp; Zhou, &quot;The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market&quot;</a></span></li></ul></li><li><span class="pol ok">✓</span><span class="who">Anaïs Galdin, Jesse Silbert</span><ul><li><q>These changes to hiring patterns lead to a 5% reduction in average wages, a 1.5% reduction in overall hiring rate per posted job, a 4% reduction in worker surplus, and a small, less than 1%, increase in employer surplus.</q> <span class="meta">explanation · 2025-11-14 · <a href="https://jesse-silbert.github.io/website/silbert_jmp.pdf" target="_blank">Galdin &amp; Silbert, &quot;Making Talk Cheap: Generative AI and Labor Market Signaling&quot;</a></span></li></ul></li><li><span class="pol ok">✓</span><span class="who">Jingyi Cui, Gabriel Dias, Justin Ye</span><ul><li><q>This shift may have important implications, including favoring established workers at the expense of newcomers trying to enter the market.</q> <span class="meta">prediction · hedged · 2026-08-24 · <a href="https://arxiv.org/html/2509.25054v2" target="_blank">Cui, Dias &amp; Ye, &quot;Signaling in the Age of AI: Evidence from Cover Letters&quot;</a></span></li></ul></li></ul><h2>Disagree <span class="count">2 people</span></h2><ul class="plain"><li><span class="pol bad">✗</span><span class="who">Emma Wiles, Zanele Munyikwa, John J. Horton</span><ul><li><q>Treated jobseekers were hired 8% more often. Contrary to concerns that the assistance takes away a valuable signal, we find no evidence that employers were less satisfied.</q> <span class="meta">evaluation · 2021-07-01 · <a href="https://www.nber.org/system/files/working_papers/w30886/w30886.pdf" target="_blank">Wiles, Munyikwa &amp; Horton, &quot;Algorithmic Writing Assistance on Jobseekers&#x27; Resumes Increases Hires&quot;</a></span></li></ul></li><li><span class="pol bad">✗</span><span class="who">Jingyi Cui, Gabriel Dias, Justin Ye</span><ul><li><q>We find no evidence that this shift in signaling has affected overall hiring rates.</q> <span class="meta">evaluation · 2026-08-24 · <a href="https://arxiv.org/html/2509.25054v2" target="_blank">Cui, Dias &amp; Ye, &quot;Signaling in the Age of AI: Evidence from Cover Letters&quot;</a></span></li></ul></li></ul><h2>No clear side <span class="count">1 person</span></h2><ul class="plain"><li><span class="pol mid">~</span><span class="who">Ana Elena Azpúrua (HBS Working Knowledge); research by Wilbur Xinyuan Chen (HKUST), Suraj Srinivasan (HBS), Saleh Zakerinia (Ohio State)</span><ul><li><q>the effects on other regions or long-term impacts “remain uncertain as adoption scales.”</q> <span class="meta">prediction · hedged · 2026-02-20 · <a href="https://www.library.hbs.edu/working-knowledge/enhance-or-eliminate-how-ai-will-likely-change-these-jobs" target="_blank">Ana Elena Azpúrua, &quot;Enhance or Eliminate? How AI Will Likely Change These Jobs&quot; (HBS Working Knowledge), on Chen, Srinivasan &amp; Zakerinia, &quot;Displacement or Complementarity? The Labor Market Impact of Generative AI&quot;</a></span></li></ul></li></ul><h2>Week by week</h2><ul class="plain"><li><span class="meta">Week of Aug 24</span> · 1: Jingyi Cui, Gabriel Dias, Justin Ye <span class="ok">✓</span></li><li><span class="meta">Week of Feb 16</span> · 1: Ana Elena Azpúrua (HBS Working Knowledge); research by Wilbur Xinyuan Chen (HKUST), Suraj Srinivasan (HBS), Saleh Zakerinia (Ohio State) <span class="mid">~</span></li><li><span class="meta">Week of Nov 10</span> · 1: Anaïs Galdin, Jesse Silbert <span class="ok">✓</span></li><li><span class="meta">Week of Jul 31</span> · 2: Xiang Hui, Oren Reshef (Washington University in St Louis), Luofeng Zhou (NYU). Organization Science 35(6), 2024 <span class="ok">✓</span>, Xiang Hui, Oren Reshef (WashU Olin), Luofeng Zhou (NYU Stern); Organization Science (Nov 2024) <span class="ok">✓</span></li><li><span class="meta">Week of Jun 28</span> · 1: Emma Wiles, Zanele Munyikwa, John J. Horton <span class="bad">✗</span></li></ul>
+<div class="note">Built 2026-12-14 13:33 UTC from the news knowledge
+graph by code. Every quote was checked against the source's own words; which side a quote takes is a model's reading,
+made twice.</div>
+</main><script data-goatcounter="https://bogdanmitu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
