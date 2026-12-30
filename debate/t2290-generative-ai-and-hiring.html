@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Generative AI and hiring</title><style>
+details.record>summary{cursor:pointer}details.record>summary h2{display:inline}
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#6b6a65;--card:#fff;--line:#e6e3dc;--accent:#2f5d8a;
+--ok:#2e7d4f;--mid:#9a6b00;--bad:#b3261e;--chip:#f1eee7}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#ecebe6;--muted:#a3a19a;
+--card:#1f1f1d;--line:#34332f;--accent:#8db8e3;--ok:#6fcf97;--mid:#e0b44c;--bad:#f28b82;--chip:#2a2926}}
+:root[data-theme="dark"]{--bg:#161615;--fg:#ecebe6;--muted:#a3a19a;--card:#1f1f1d;--line:#34332f;--accent:#8db8e3;
+--ok:#6fcf97;--mid:#e0b44c;--bad:#f28b82;--chip:#2a2926}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+.scan{font-size:13.5px;font-weight:600;margin:2px 0 6px}.scan.stale{color:var(--bad)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+.meta{color:var(--muted);font-size:12.5px}.t{font-weight:600}
+.one{margin:4px 0}.badge{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:99px;
+border:1px solid currentColor;margin-left:6px;white-space:nowrap}
+.ok{color:var(--ok)}.mid{color:var(--mid)}.bad{color:var(--bad)}
+details>summary{cursor:pointer;color:var(--muted);font-size:13px}
+ul{margin:6px 0 2px;padding-left:20px}.note{font-size:13px;color:var(--muted);margin-top:4px}
+details.src{border-top:1px solid var(--line);padding:6px 0}
+details.src>summary{font-size:16px;color:var(--fg);font-weight:600;padding:6px 0}
+.count{color:var(--muted);font-weight:400;font-size:13px}
+.story{border-left:3px solid var(--accent)}
+.story ul{list-style:none;padding-left:0}.story li{margin:6px 0}
+.who{font-weight:600;font-size:13px}.role{font-size:11.5px;color:var(--muted);border:1px solid var(--line);
+border-radius:99px;padding:0 6px;margin-left:4px}.role.own{color:var(--ok);border-color:currentColor}
+.plain{list-style:none;padding-left:0}.plain li{margin:4px 0}
+details.takes{margin-top:6px;border-top:1px dashed var(--line);padding-top:6px}
+.takes li{font-size:13.5px}.takes q{font-style:italic}
+.pol{display:inline-block;min-width:18px;text-align:center;font-weight:700;margin-right:4px}
+.card .sum{margin:6px 0 4px;font-size:15px}.card .sum p{margin:0 0 8px;line-height:1.55}.more{font-size:13px;font-weight:600}
+.toc{margin:4px 0 16px;padding-left:24px}.toc li{margin:3px 0}.story[id]{scroll-margin-top:64px}
+.lede .fh{font-size:21px;font-weight:700;margin:30px 0 4px}.lede .fh:first-child{margin-top:8px}
+.lede .fh .count{font-size:14px;font-weight:400;color:var(--muted)}
+.lede .lh{font-size:18px;font-weight:700;line-height:1.3;margin:28px 0 6px;padding-left:10px;border-left:4px solid var(--accent)}
+.lede .lh:first-child{margin-top:12px}.lede .lh.also{color:var(--muted);border-left-color:var(--line)}
+.lede .ls{margin:0 0 4px 14px;font-size:15px;line-height:1.55}.lede .toc{margin:0 0 4px 14px}
+.summary p{margin:0 0 10px;font-size:16px;line-height:1.6}sup a{font-size:11px;padding:0 1px}
+.fn{font-size:13px;color:var(--muted)}.fn li{margin:4px 0}.fn q{font-style:italic;color:var(--fg)}
+.inf{font-size:11px;color:var(--mid);margin-left:2px}.crumb{font-size:13px;margin-bottom:12px}
+details.rq{border-top:1px solid var(--line);padding:8px 0}details.rq>summary{font-size:15px;color:var(--fg);font-weight:600}
+details.rq p{margin:8px 0;line-height:1.55}
+.record h3{font-size:15px;margin:14px 0 2px}.record h3:first-child{margin-top:2px}.record li{margin:6px 0}
+nav{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:1}
+nav input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font-size:14px}
+.jump{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:14px;margin-bottom:8px}
+.jump a{text-decoration:none}.jump .n{color:var(--muted);font-size:12px;margin-left:3px}.jump .bar{width:1px;height:16px;background:var(--line)}
+.jump details{position:relative}.jump summary{cursor:pointer;color:var(--accent);list-style:none}.jump summary::-webkit-details-marker{display:none}
+.jump details>div{position:absolute;top:22px;left:0;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:8px;
+padding:6px 0;min-width:180px;box-shadow:0 4px 14px rgba(0,0,0,.12)}.jump details>div a{display:block;padding:5px 12px}
+h2[id],details[id]{scroll-margin-top:100px}details#arguments>summary .n{color:var(--muted);font-size:14px;margin-left:6px}
+
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}td,th{border-bottom:1px solid var(--line);
+padding:5px 6px;text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600}.num{white-space:nowrap}
+.wrap{overflow-x:auto}ul.plain ul{margin:2px 0 8px}details{margin:6px 0}details>summary{cursor:pointer}
+h3{font-size:15px;margin:16px 0 2px}</style></head><body><main>
+<div class="crumb"><a href="../digest.html">← AI news digest</a> · <a href="index.html">All debates</a></div><h1>Generative AI and hiring</h1><div class="one">“Generative AI is weakening hiring signals and making it harder for entry-level applicants to get hired”</div><div class="sub">5 people · 5 agree · 1 no clear side · 11 views · 2026-12-23 to 2026-12-29</div><div class="note">Who stands where on the statement above, from their own words. A person's side is shown only where two separate readings of the quote agree; otherwise they are under "Side unclear". This page does not say who is right.</div><h2>Agree <span class="count">5 people</span></h2><ul class="plain"><li><span class="pol ok">✓</span><span class="who">arXiv: AI, work and loneliness</span><ul><li><q>AI erodes signal in text</q> <span class="meta">explanation · 2026-12-23 · <a href="https://arxiv.org/abs/2612.38607v1" target="_blank">Adversarial Hiring</a></span></li><li><q>For entry-level roles in occupations with few AI-proof signals, firms defend against signal erosion by hiring more through traditional channels like recruiters and referrals, relying more on experience and credentials, intensifying interviews, and reducing hiring.</q> <span class="meta">explanation · 2026-12-23 · <a href="https://arxiv.org/abs/2612.38607v1" target="_blank">Adversarial Hiring</a></span></li><li><q>explaining one-fifth of the relative slowdown in entry-level hiring since 2023</q> <span class="meta">explanation · 2026-12-23 · <a href="https://arxiv.org/abs/2612.38607v1" target="_blank">Adversarial Hiring</a></span></li></ul></li><li><span class="pol ok">✓</span><span class="who">Revelio Labs</span><ul><li><q>Generative AI has made it nearly free, so candidates send many more polished applications, employers screen them with AI, and the application stops telling anyone apart.</q> <span class="meta">explanation · 2026-12-29 · <a href="https://www.reveliolabs.com/news/social/2026-workforce-insights-wrapped" target="_blank">2026 Workforce Insights Wrapped</a></span></li><li><q>Employers fall back on experience and referrals, which first-time job seekers lack.</q> <span class="meta">explanation · 2026-12-29 · <a href="https://www.reveliolabs.com/news/social/2026-workforce-insights-wrapped" target="_blank">2026 Workforce Insights Wrapped</a></span></li></ul></li><li><span class="pol ok">✓</span><span class="who">Several economists</span><ul><li><q>According to several economists, AI may be partly to blame, but not in the way techno-utopians predicted.</q> <span class="meta">explanation · hedged · 2026-12-23 · <a href="https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new" target="_blank">Why Nobody Can Find a New Job</a> · via Derek Thompson</span></li></ul></li><li><span class="pol ok">✓</span><span class="who">Derek Thompson</span><ul><li><q>Rather than making work and hiring more efficient, AI may be creating a dystopian job market for applicants and employers alike.</q> <span class="meta">explanation · hedged · 2026-12-23 · <a href="https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new" target="_blank">Why Nobody Can Find a New Job</a></span></li></ul></li><li><span class="pol ok">✓</span><span class="who">Arjun Ramani and Whitney Zhang</span><ul><li><q>so many job applicants are now using AI to compose their application materials that employers have trouble distinguishing between candidates</q> <span class="meta">explanation · hedged · 2026-12-24 · <a href="https://agglomerations.eig.org/p/ten-facts-about-the-job-market-for" target="_blank">Ten Facts about the Job Market for Twenty-Somethings</a> · via Agglomerations (EIG)</span></li></ul></li></ul><h2>No clear side <span class="count">1 person</span></h2><ul class="plain"><li><span class="pol mid">~</span><span class="who">arXiv: AI, work and loneliness</span><ul><li><i>Quote not reprinted: this page already repeats as much of this article as we allow.</i> <span class="meta">explanation · 2026-12-23 · <a href="https://arxiv.org/abs/2612.38607v1" target="_blank">Adversarial Hiring</a></span></li></ul></li></ul><h2>Side unclear <span class="count">2 people</span></h2><ul class="plain"><li><span class="pol ">·</span><span class="who">arXiv: AI, work and loneliness</span><ul><li><q>technologies can worsen welfare in adversarial settings</q> <span class="meta">evaluation · 2026-12-23 · <a href="https://arxiv.org/abs/2612.38607v1" target="_blank">Adversarial Hiring</a></span></li></ul></li><li><span class="pol ">·</span><span class="who">Revelio Labs</span><ul><li><q>the workers AI affects most are the ones trying to get onto a new rung of the ladder.</q> <span class="meta">evaluation · 2026-12-29 · <a href="https://www.reveliolabs.com/news/social/2026-workforce-insights-wrapped" target="_blank">2026 Workforce Insights Wrapped</a></span></li></ul></li></ul><h2>Week by week</h2><ul class="plain"><li><span class="meta">Week of Dec 28</span> · 1: Revelio Labs <span class="ok">✓</span></li><li><span class="meta">Week of Dec 21</span> · 4: arXiv: AI, work and loneliness <span class="ok">✓</span>, Several economists <span class="ok">✓</span>, Derek Thompson <span class="ok">✓</span>, Arjun Ramani and Whitney Zhang <span class="ok">✓</span></li></ul>
+<div class="note">Built 2026-12-30 13:45 UTC from the news knowledge
+graph by code. Every quote was checked against the source's own words; which side a quote takes is a model's reading,
+made twice.</div>
+</main><script data-goatcounter="https://bogdanmitu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
